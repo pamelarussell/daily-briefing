@@ -5625,5 +5625,88 @@
    "oa:W7158695356"
   ],
   "date": "2026-11-27"
+ },
+ {
+  "title": "Sellas claims Phase 3 win on AML cancer vaccine",
+  "keys": [
+   "url:https://endpoints.news/sellas-claims-phase-3-win-on-aml-cancer-vaccine",
+   "url:https://fiercebiotech.com/biotech/sellas-marks-nine-month-survival-benefit-late-stage-leukemia-vaccine-study",
+   "url:https://statnews.com/2026/11/17/sellas-blood-cancer-immunotherapy-succeeds-clinical-trial",
+   "story:94161b969f"
+  ],
+  "date": "2026-11-28"
+ },
+ {
+  "title": "Biogen's tau drug slows Alzheimer's progression after nearly two years of treatment",
+  "keys": [
+   "url:https://fiercebiotech.com/biotech/biogens-tau-therapy-drives-bigger-benefits-2-year-alzheimers-update",
+   "url:https://endpoints.news/ctad26-biogens-tau-drug-slows-alzheimers-more-after-nearly-two-years",
+   "story:508ebcdaf1"
+  ],
+  "date": "2026-11-28"
+ },
+ {
+  "title": "Developmental and MAPK-responsive transcription factors regulate distinct malignant cell states and associated genetic dependencies in pancreatic cancer",
+  "keys": [
+   "url:https://doi.org/10.1038/s41588-026-02714-8",
+   "doi:10.1038/s41588-026-02714-8",
+   "pmid:https://pubmed.ncbi.nlm.nih.gov/42649389",
+   "oa:W7204258842"
+  ],
+  "date": "2026-11-28"
+ },
+ {
+  "title": "An open structure-guided RNA foundation model for generalizable prediction",
+  "keys": [
+   "url:https://doi.org/10.1038/s41586-026-11210-2",
+   "doi:10.1038/s41586-026-11210-2",
+   "pmid:https://pubmed.ncbi.nlm.nih.gov/42983082",
+   "oa:W4413120297"
+  ],
+  "date": "2026-11-28"
+ },
+ {
+  "title": "Claude was trained on protein sequences at scale",
+  "keys": [
+   "url:https://xinmingtu.cn/blog/2026/claude-opus-5-5-protein-sequences",
+   "hn:50541619"
+  ],
+  "date": "2026-11-28"
+ },
+ {
+  "title": "GLM-5.4: Toward generalized coding with our first loop transformer",
+  "keys": [
+   "url:https://z.ai/blog/glm-5.4",
+   "hn:50609685"
+  ],
+  "date": "2026-11-28"
+ },
+ {
+  "title": "The derived Auslander–Iyama correspondence",
+  "keys": [
+   "url:https://doi.org/10.1090/jams/1079",
+   "doi:10.1090/jams/1079",
+   "oa:W7161840241"
+  ],
+  "date": "2026-11-28"
+ },
+ {
+  "title": "Combination of ATLAS and CMS Searches for Higgs Boson Pair Production at s = 13 TeV",
+  "keys": [
+   "url:https://doi.org/10.1103/27s7-2frt",
+   "doi:10.1103/27s7-2frt",
+   "pmid:https://pubmed.ncbi.nlm.nih.gov/42854147",
+   "oa:W7133217412"
+  ],
+  "date": "2026-11-28"
+ },
+ {
+  "title": "Detonating A Huge Pile of Lead Azide. Really. (Updated)",
+  "keys": [
+   "url:https://science.org/content/blog-post/detonating-huge-pile-lead-azide-really",
+   "hn:50588982",
+   "rss:2e6597a5bd"
+  ],
+  "date": "2026-11-28"
  }
 ]
