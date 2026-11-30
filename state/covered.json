@@ -5789,5 +5789,97 @@
    "story:7cdbe86bc8"
   ],
   "date": "2026-11-29"
+ },
+ {
+  "title": "Sanofi acquires Insmed for $41B, largest pharma deal of the year",
+  "keys": [
+   "url:https://genengnews.com/topics/translational-medicine/with-planned-41b-insmed-acquisition-sanofi-inks-years-biggest-ma-deal",
+   "url:https://fiercebiotech.com/pharma/sanofi-inks-41b-insmed-buyout-post-dupixent-growth-drivers",
+   "url:https://endpoints.news/sanofi-makes-a-huge-bet-on-life-after-dupixent",
+   "url:https://endpoints.news/sanofi-to-buy-insmed-for-41b-in-industrys-largest-acquisition-in-years",
+   "url:https://statnews.com/2026/11/24/sanofi-insmed-acquisition-dupixent-rare-disease-inflammation",
+   "url:https://genengnews.com/topics/translational-medicine/stockwatch-insmed-jumps-on-report-of-takeover-interest-by-sanofi-as-analysts-conclude-a-deal-would-make-sense",
+   "url:https://endpoints.news/sanofi-considering-a-deal-to-acquire-insmed-according-to-report",
+   "story:ca947a918d"
+  ],
+  "date": "2026-11-30"
+ },
+ {
+  "title": "Roche wins FDA approval for breast cancer SERD pill, expanding treatment options",
+  "keys": [
+   "url:https://biopharmadive.com/news/fda-roche-wilserdly-breast-cancer-approval-early-stage/875563",
+   "url:https://endpoints.news/roche-wins-second-fda-approval-for-breast-cancer-pill-opening-up-bigger-market",
+   "url:https://biopharmadive.com/news/roche-fda-approve-wilserdly-giredestrant-breast-cancer/874884",
+   "url:https://endpoints.news/roche-enters-the-serd-market-with-fda-approval-in-late-stage-breast-cancer",
+   "url:https://statnews.com/2026/11/16/fda-approves-new-roche-breast-cancer-drug",
+   "story:b56b55a97e"
+  ],
+  "date": "2026-11-30"
+ },
+ {
+  "title": "Retatrutide, a Triple Hormone Receptor Agonist, for Treatment of Obesity",
+  "keys": [
+   "url:https://doi.org/10.1056/nejmoa2604169",
+   "doi:10.1056/nejmoa2604169",
+   "pmid:https://pubmed.ncbi.nlm.nih.gov/42814954",
+   "oa:W7214802080"
+  ],
+  "date": "2026-11-30"
+ },
+ {
+  "title": "Poxvirus machinery mapped with electron microscopy reveals paired engines structure",
+  "keys": [
+   "url:https://genengnews.com/topics/infectious-diseases/poxvirus-machinery-mapped-with-electron-microscopy-shows-paired-engines",
+   "url:https://nature.com/articles/d41586-026-03436-x",
+   "doi:10.1038/d41586-026-03436-x",
+   "story:100a1fa068"
+  ],
+  "date": "2026-11-30"
+ },
+ {
+  "title": "Single-sequence, structure-free allosteric residue prediction with protein language models",
+  "keys": [
+   "url:https://doi.org/10.1016/j.cels.2026.101784",
+   "doi:10.1016/j.cels.2026.101784",
+   "pmid:https://pubmed.ncbi.nlm.nih.gov/43085354",
+   "oa:W4403141342"
+  ],
+  "date": "2026-11-30"
+ },
+ {
+  "title": "Biexact von Neumann algebras",
+  "keys": [
+   "url:https://doi.org/10.1007/s00222-026-01461-1",
+   "doi:10.1007/s00222-026-01461-1",
+   "oa:W4386907172"
+  ],
+  "date": "2026-11-30"
+ },
+ {
+  "title": "Sage S2.1 Flash Technical Report",
+  "keys": [
+   "url:https://arxiv.org/abs/2611.21072",
+   "arxiv:2611.21072",
+   "hf:2611.21072"
+  ],
+  "date": "2026-11-30"
+ },
+ {
+  "title": "Google's AI answers reducing search traffic by 40%",
+  "keys": [
+   "url:https://revscope.co/blog/search-seo-geo-2026",
+   "hn:50540178"
+  ],
+  "date": "2026-11-30"
+ },
+ {
+  "title": "Aharonov–Bohm interference in a $${\\pmb{\\mathbb{Z}}}_{\\bf{2}}$$ lattice gauge theory on a hybrid qubit–oscillator quantum computer",
+  "keys": [
+   "url:https://doi.org/10.1038/s41567-026-03400-6",
+   "doi:10.1038/s41567-026-03400-6",
+   "pmid:https://pubmed.ncbi.nlm.nih.gov/42870916",
+   "oa:W7214377208"
+  ],
+  "date": "2026-11-30"
  }
 ]
