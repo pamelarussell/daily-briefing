@@ -1,73 +1,5 @@
 [
  {
-  "date": "2026-11-01",
-  "tag": "ep-2026-11-01",
-  "title": "Nov 1: AI Shakes Math and Biology as Pharma Scores Big Trial Wins",
-  "published": "2026-11-01T14:01:31.294303+00:00",
-  "guid": "pamelarussell/daily-briefing:2026-11-01",
-  "audio_url": "https://github.com/pamelarussell/daily-briefing/releases/download/ep-2026-11-01/briefing-2026-11-01.mp3",
-  "bytes": 465452,
-  "seconds": 58.1,
-  "description_text": "A roundup of AI's growing footprint in mathematics and biology research, major pharma trial results in oncology, multiple sclerosis, and diabetes, and a landmark month-long antimatter trapping experiment.\n\n1. OpenAI announces three major science discoveries; mathematics community grapples with AI-generated proofs (Science (news), New York Times)\n   Why it's here: 5 days old; covered by 3 outlets across 2 outlet types (science press, general press); 1159 Hacker News points / 824 comments; fast-tracked: younger than the usual waiting period, admitted on exceptional traction\n   https://www.science.org/content/article/ai-shaking-math-can-its-proofs-be-trusted\n2. GPT-6.1 Terra (openai.com)\n   Why it's here: 6 days old; 637 Hacker News points / 427 comments; fast-tracked: younger than the usual waiting period, admitted on exceptional traction\n   https://openai.com/index/introducing-gpt-6-1-terra/\n3. GSK's B7-H3 ADC drives 67% cancer risk reduction in Phase 3 China trial with Hansoh (Endpoints News, BioPharma Dive, STAT, Fierce Biotech)\n   Why it's here: 13 days old; covered by 4 outlets across 1 outlet type (biotech/health trade press)\n   https://endpoints.news/roche-does-400m-upfront-15b-deal-with-chinas-hansoh/\n4. Novartis MS treatment cuts relapse rates in pivotal trials; fenebrutinib BTK inhibitor builds blockbuster case (Fierce Biotech, STAT)\n   Why it's here: 10 days old; covered by 2 outlets across 1 outlet type (biotech/health trade press)\n   https://www.fiercebiotech.com/biotech/roche-builds-blockbuster-btk-case-multiple-sclerosis-fda-decision-approaches\n5. Survodutide Once Weekly in Adults with Obesity and Type 2 Diabetes (New England Journal of Medicine)\n   Why it's here: 5 weeks old; 6 citations\n   https://doi.org/10.1056/nejmoa2607219\n6. Milvexian with Antiplatelet Therapy after Acute Coronary Syndrome Event (New England Journal of Medicine)\n   Why it's here: 9 weeks old; 7 citations\n   https://doi.org/10.1056/nejmoa2608717\n7. Times are changing but order matters: transferable prediction of small-molecule liquid chromatography retention times (Nature Methods)\n   Why it's here: 5 weeks old; 6 citations\n   https://doi.org/10.1038/s41592-026-03243-2\n8. Using thousands of AI agents to uncover new leads in biological data (openai.com)\n   Why it's here: 11 days old; 160 Hacker News points / 106 comments\n   https://openai.com/index/scaling-ai-research-for-complex-biological-data/\n9. Physicists trap single antimatter particle for a month, opening door to revolutionary physics (Nature)\n   Why it's here: 12 days old; covered by 1 outlet across 1 outlet type (science press); 351 Hacker News points / 103 comments\n   https://www.nature.com/articles/d41586-026-03342-2\n\nAI-generated summary; check the linked sources before relying on any detail. Full transcript in the episode notes.",
-  "notes_html": "<p>A roundup of AI&#x27;s growing footprint in mathematics and biology research, major pharma trial results in oncology, multiple sclerosis, and diabetes, and a landmark month-long antimatter trapping experiment.</p>\n<ol>\n<li><strong>OpenAI announces three major science discoveries; mathematics community grapples with AI-generated proofs</strong> — Science (news), New York Times · Mathematics<br><br><em>Why it's here:</em> 5 days old; covered by 3 outlets across 2 outlet types (science press, general press); 1159 Hacker News points / 824 comments; fast-tracked: younger than the usual waiting period, admitted on exceptional traction<br><a href=\"https://www.science.org/content/article/ai-shaking-math-can-its-proofs-be-trusted\">source</a> · <a href=\"https://news.ycombinator.com/item?id=50251344\">Hacker News discussion</a> · <a href=\"https://www.nytimes.com/2026/10/27/science/ai-problem-interpretability.html\">NYT Science</a></li>\n<li><strong>GPT-6.1 Terra</strong> — openai.com · AI<br><br><em>Why it's here:</em> 6 days old; 637 Hacker News points / 427 comments; fast-tracked: younger than the usual waiting period, admitted on exceptional traction<br><a href=\"https://openai.com/index/introducing-gpt-6-1-terra/\">source</a> · <a href=\"https://news.ycombinator.com/item?id=50248124\">Hacker News discussion</a></li>\n<li><strong>GSK&#x27;s B7-H3 ADC drives 67% cancer risk reduction in Phase 3 China trial with Hansoh</strong> — Endpoints News, BioPharma Dive, STAT, Fierce Biotech · Biotech &amp; pharma<br><br><em>Why it's here:</em> 13 days old; covered by 4 outlets across 1 outlet type (biotech/health trade press)<br><a href=\"https://endpoints.news/roche-does-400m-upfront-15b-deal-with-chinas-hansoh/\">source</a> · <a href=\"https://www.biopharmadive.com/news/roche-hansoh-veradermics-rasonque-europe-orbimed-china-ultragenyx/833248/\">BioPharma Dive</a> · <a href=\"https://www.statnews.com/2026/10/26/gsk-cancer-esmo-adcs-jemperli/\">STAT</a> · <a href=\"https://www.fiercebiotech.com/biotech/gsks-b7-h3-adc-drives-67-cancer-risk-reduction-phase-3\">Fierce Biotech</a></li>\n<li><strong>Novartis MS treatment cuts relapse rates in pivotal trials; fenebrutinib BTK inhibitor builds blockbuster case</strong> — Fierce Biotech, STAT · Biotech &amp; pharma<br><br><em>Why it's here:</em> 10 days old; covered by 2 outlets across 1 outlet type (biotech/health trade press)<br><a href=\"https://www.fiercebiotech.com/biotech/roche-builds-blockbuster-btk-case-multiple-sclerosis-fda-decision-approaches\">source</a> · <a href=\"https://www.statnews.com/2026/10/23/novartis-remibrutinib-multiple-sclerosis-trial-results/\">STAT</a></li>\n<li><strong>Survodutide Once Weekly in Adults with Obesity and Type 2 Diabetes</strong> — New England Journal of Medicine · Biology &amp; biomedical research<br><br><em>Why it's here:</em> 5 weeks old; 6 citations<br><a href=\"https://doi.org/10.1056/nejmoa2607219\">source</a></li>\n<li><strong>Milvexian with Antiplatelet Therapy after Acute Coronary Syndrome Event</strong> — New England Journal of Medicine · Biology &amp; biomedical research<br><br><em>Why it's here:</em> 9 weeks old; 7 citations<br><a href=\"https://doi.org/10.1056/nejmoa2608717\">source</a></li>\n<li><strong>Times are changing but order matters: transferable prediction of small-molecule liquid chromatography retention times</strong> — Nature Methods · Computational biology &amp; bioinformatics<br><br><em>Why it's here:</em> 5 weeks old; 6 citations<br><a href=\"https://doi.org/10.1038/s41592-026-03243-2\">source</a></li>\n<li><strong>Using thousands of AI agents to uncover new leads in biological data</strong> — openai.com · AI for biology &amp; medicine<br><br><em>Why it's here:</em> 11 days old; 160 Hacker News points / 106 comments<br><a href=\"https://openai.com/index/scaling-ai-research-for-complex-biological-data/\">source</a> · <a href=\"https://news.ycombinator.com/item?id=50180752\">Hacker News discussion</a></li>\n<li><strong>Physicists trap single antimatter particle for a month, opening door to revolutionary physics</strong> — Nature · Science beyond biology<br><br><em>Why it's here:</em> 12 days old; covered by 1 outlet across 1 outlet type (science press); 351 Hacker News points / 103 comments<br><a href=\"https://www.nature.com/articles/d41586-026-03342-2\">source</a> · <a href=\"https://news.ycombinator.com/item?id=50186450\">Hacker News discussion</a></li>\n</ol>\n<h3>Transcript</h3>\n<p>Welcome to your science briefing for Sunday, November 1st. Today we&#x27;re covering a heated debate over AI-generated math proofs, a new flagship AI model, an agent-driven approach to biological discovery, several major pharmaceutical trial results, and a month-long antimatter trapping experiment in fundamental physics.</p>\n<p>We start with mathematics. OpenAI announced what it describes as three new discoveries in mathematics, computer science, and physics, and the claims have set off a vigorous debate in the math community. According to Science&#x27;s news coverage, researchers are questioning the company&#x27;s reliance on the Lean proof-checking software to validate AI-generated proofs. The New York Times reported on one specific claim involving advances related to a quasi-Riemann Hypothesis problem, framing the story as a question of whether a famously hard problem just got easier. Nature and the New York Times both reported that Fields medalist Terence Tao has called for what he terms</p>\n<p><em>AI-generated summary. Check the linked sources before relying on any detail.</em></p>",
-  "items": [
-   {
-    "id": "story:1711bae280",
-    "title": "OpenAI announces three major science discoveries; mathematics community grapples with AI-generated proofs",
-    "url": "https://www.science.org/content/article/ai-shaking-math-can-its-proofs-be-trusted",
-    "category": "mathematics"
-   },
-   {
-    "id": "hn:50248124",
-    "title": "GPT-6.1 Terra",
-    "url": "https://openai.com/index/introducing-gpt-6-1-terra/",
-    "category": "ai_general"
-   },
-   {
-    "id": "story:95272f1c88",
-    "title": "GSK's B7-H3 ADC drives 67% cancer risk reduction in Phase 3 China trial with Hansoh",
-    "url": "https://endpoints.news/roche-does-400m-upfront-15b-deal-with-chinas-hansoh/",
-    "category": "biotech_pharma_news"
-   },
-   {
-    "id": "story:a5ccd5e843",
-    "title": "Novartis MS treatment cuts relapse rates in pivotal trials; fenebrutinib BTK inhibitor builds blockbuster case",
-    "url": "https://www.fiercebiotech.com/biotech/roche-builds-blockbuster-btk-case-multiple-sclerosis-fda-decision-approaches",
-    "category": "biotech_pharma_news"
-   },
-   {
-    "id": "oa:W7215104109",
-    "title": "Survodutide Once Weekly in Adults with Obesity and Type 2 Diabetes",
-    "url": "https://doi.org/10.1056/nejmoa2607219",
-    "category": "bio_biomed_research"
-   },
-   {
-    "id": "oa:W7204630834",
-    "title": "Milvexian with Antiplatelet Therapy after Acute Coronary Syndrome Event",
-    "url": "https://doi.org/10.1056/nejmoa2608717",
-    "category": "bio_biomed_research"
-   },
-   {
-    "id": "oa:W7215068659",
-    "title": "Times are changing but order matters: transferable prediction of small-molecule liquid chromatography retention times",
-    "url": "https://doi.org/10.1038/s41592-026-03243-2",
-    "category": "compbio_bioinformatics"
-   },
-   {
-    "id": "hn:50180752",
-    "title": "Using thousands of AI agents to uncover new leads in biological data",
-    "url": "https://openai.com/index/scaling-ai-research-for-complex-biological-data/",
-    "category": "ai_for_bio_med"
-   },
-   {
-    "id": "story:1b78cf1b36",
-    "title": "Physicists trap single antimatter particle for a month, opening door to revolutionary physics",
-    "url": "https://www.nature.com/articles/d41586-026-03342-2",
-    "category": "science_breakthroughs"
-   }
-  ]
- },
- {
   "date": "2026-11-02",
   "tag": "ep-2026-11-02",
   "title": "Nov 2: Qiagen Buyout, Ebola Spreads, Nuclear Clock Debuts",
@@ -2029,6 +1961,74 @@
     "id": "story:14d658a371",
     "title": "BepiColombo spacecraft reaches Mercury after eight-year odyssey",
     "url": "https://www.theguardian.com/science/2026/nov/20/spacecraft-mercury-second-ever-mission-orbit-bepicolombo",
+    "category": "science_breakthroughs"
+   }
+  ]
+ },
+ {
+  "date": "2026-12-03",
+  "tag": "ep-2026-12-03",
+  "title": "Dec 3: Cardiovascular Trials, AI Biotech Deals, and a Network Theorem",
+  "published": "2026-12-03T08:40:07.865596+00:00",
+  "guid": "pamelarussell/daily-briefing:2026-12-03",
+  "audio_url": "https://github.com/pamelarussell/daily-briefing/releases/download/ep-2026-12-03/briefing-2026-12-03.mp3",
+  "bytes": 4229420,
+  "seconds": 528.6,
+  "description_text": "A roundup of large cardiovascular outcome trials with null results, two biotech wins in lung cancer and hepatitis D, a settled theorem on network resilience, and a debate over who AI agents really serve.\n\n1. GSK's Nuvalent buyout delivers with FDA approval for lung cancer drug Nelkarmi (Endpoints News, BioPharma Dive)\n   Why it's here: 16 days old; covered by 2 outlets across 1 outlet type (biotech/health trade press)\n   https://endpoints.news/gsks-nuvalent-buyout-delivers-again-as-fda-clears-nelkarmi-for-lung-cancer/\n2. Mirum achieves phase 3 success with hepatitis D treatment brelovitug (Fierce Biotech, The Verge (AI))\n   Why it's here: 3 weeks old; covered by 2 outlets across 2 outlet types (biotech/health trade press, tech press)\n   https://www.fiercebiotech.com/biotech/mirum-scores-again-hepatitis-d-phase-3-setting-stage-fda-run\n3. Interleukin-6 Inhibition with Ziltivekimab for Atherosclerotic Disease (New England Journal of Medicine)\n   Why it's here: 4 weeks old; 14 citations\n   https://doi.org/10.1056/nejmoa2612126\n4. Pelacarsen and Cardiovascular Outcomes in Patients with High Lipoprotein(a) (New England Journal of Medicine)\n   Why it's here: 4 weeks old; 13 citations\n   https://doi.org/10.1056/nejmoa2610159\n5. A multi-tissue atlas of genetic regulatory effects in sheep (Nature Genetics)\n   Why it's here: 3 weeks old; 12 citations\n   https://doi.org/10.1038/s41588-026-02825-2\n6. Network science research nails down theory of perfect resilience (Quanta Magazine)\n   Why it's here: 13 days old; covered by 1 outlet across 1 outlet type (science press); 17 Hacker News points / 1 comments\n   https://www.quantamagazine.org/network-researchers-nail-down-theory-of-perfect-resilience-20261120/\n7. Anthropic acquires one-person AI-powered biotech startup (Nature)\n   Why it's here: 3 weeks old; covered by 1 outlet across 1 outlet type (science press)\n   https://www.nature.com/articles/d41586-026-03412-5\n8. LLM agents work for their parent companies, not for you (michaelharley.net)\n   Why it's here: 9 days old; 1036 Hacker News points / 417 comments; fast-tracked: younger than the usual waiting period, admitted on exceptional traction\n   https://michaelharley.net/posts/2026/11/01/llm-agents-work-for-their-parent-companies-not-for-you/\n9. Quantitative measurement of viscosity in two-dimensional electron fluids (Science)\n   Why it's here: 3 weeks old; 25 citations\n   https://doi.org/10.1126/science.adr5469\n\nAI-generated summary; check the linked sources before relying on any detail. Full transcript in the episode notes.",
+  "notes_html": "<p>A roundup of large cardiovascular outcome trials with null results, two biotech wins in lung cancer and hepatitis D, a settled theorem on network resilience, and a debate over who AI agents really serve.</p>\n<ol>\n<li><strong>GSK&#x27;s Nuvalent buyout delivers with FDA approval for lung cancer drug Nelkarmi</strong> — Endpoints News, BioPharma Dive · Biotech &amp; pharma<br><br><em>Why it's here:</em> 16 days old; covered by 2 outlets across 1 outlet type (biotech/health trade press)<br><a href=\"https://endpoints.news/gsks-nuvalent-buyout-delivers-again-as-fda-clears-nelkarmi-for-lung-cancer/\">source</a> · <a href=\"https://www.biopharmadive.com/news/arcus-quemliclustat-belite-amgen-opdivo-biosimilar/875512/\">BioPharma Dive</a></li>\n<li><strong>Mirum achieves phase 3 success with hepatitis D treatment brelovitug</strong> — Fierce Biotech, The Verge (AI) · Biotech &amp; pharma<br><br><em>Why it's here:</em> 3 weeks old; covered by 2 outlets across 2 outlet types (biotech/health trade press, tech press)<br><a href=\"https://www.fiercebiotech.com/biotech/mirum-scores-again-hepatitis-d-phase-3-setting-stage-fda-run\">source</a> · <a href=\"https://www.theverge.com/ai-artificial-intelligence/1031063/jensen-huang-ai-race-us-china-spy\">The Verge (AI)</a></li>\n<li><strong>Interleukin-6 Inhibition with Ziltivekimab for Atherosclerotic Disease</strong> — New England Journal of Medicine · Biology &amp; biomedical research<br><br><em>Why it's here:</em> 4 weeks old; 14 citations<br><a href=\"https://doi.org/10.1056/nejmoa2612126\">source</a></li>\n<li><strong>Pelacarsen and Cardiovascular Outcomes in Patients with High Lipoprotein(a)</strong> — New England Journal of Medicine · Biology &amp; biomedical research<br><br><em>Why it's here:</em> 4 weeks old; 13 citations<br><a href=\"https://doi.org/10.1056/nejmoa2610159\">source</a></li>\n<li><strong>A multi-tissue atlas of genetic regulatory effects in sheep</strong> — Nature Genetics · Computational biology &amp; bioinformatics<br><br><em>Why it's here:</em> 3 weeks old; 12 citations<br><a href=\"https://doi.org/10.1038/s41588-026-02825-2\">source</a></li>\n<li><strong>Network science research nails down theory of perfect resilience</strong> — Quanta Magazine · Mathematics<br><br><em>Why it's here:</em> 13 days old; covered by 1 outlet across 1 outlet type (science press); 17 Hacker News points / 1 comments<br><a href=\"https://www.quantamagazine.org/network-researchers-nail-down-theory-of-perfect-resilience-20261120/\">source</a></li>\n<li><strong>Anthropic acquires one-person AI-powered biotech startup</strong> — Nature · AI for biology &amp; medicine<br><br><em>Why it's here:</em> 3 weeks old; covered by 1 outlet across 1 outlet type (science press)<br><a href=\"https://www.nature.com/articles/d41586-026-03412-5\">source</a></li>\n<li><strong>LLM agents work for their parent companies, not for you</strong> — michaelharley.net · AI<br><br><em>Why it's here:</em> 9 days old; 1036 Hacker News points / 417 comments; fast-tracked: younger than the usual waiting period, admitted on exceptional traction<br><a href=\"https://michaelharley.net/posts/2026/11/01/llm-agents-work-for-their-parent-companies-not-for-you/\">source</a> · <a href=\"https://news.ycombinator.com/item?id=50627340\">Hacker News discussion</a></li>\n<li><strong>Quantitative measurement of viscosity in two-dimensional electron fluids</strong> — Science · Science beyond biology<br><br><em>Why it's here:</em> 3 weeks old; 25 citations<br><a href=\"https://doi.org/10.1126/science.adr5469\">source</a></li>\n</ol>\n<h3>Transcript</h3>\n<p>Welcome to your science and technology briefing for Thursday, December third. Today we cover two major cardiovascular trials that came up empty, a lung cancer approval and a hepatitis D trial success, a mathematical proof that settles a decade-old networking question, a new genetic atlas in sheep, a measurement of viscosity in two-dimensional electron fluids, and a widely discussed essay on who artificial intelligence agents actually serve.</p>\n<p>We start with biotech and pharma. The Food and Drug Administration has granted accelerated approval to GSK&#x27;s lung cancer drug, called Nelkarmi. According to Endpoints News and BioPharma Dive, this approval validates GSK&#x27;s ten point six billion dollar acquisition of Nuvalent, the company that originally developed the drug. The coverage here is limited to trade press confirming the approval itself; specific trial data were not included in the material available. This made our list because two separate biotech trade outlets picked it up within about two weeks of the news.</p>\n<p>Next, Mirum Pharmaceuticals reported a second consecutive phase three success for its hepatitis D antibody, brelovitug. According to Fierce Biotech, in the Azure-four trial, fifty nine percent of patients on a weekly three hundred milligram dose achieved both virologic response and normalization of liver enzymes after twenty four weeks, compared with forty four percent on a monthly nine hundred milligram dose. No patients in the untreated comparison arm met that bar. The trial enrolled one hundred thirteen previously untreated patients with substantial disease burden, more than half with cirrhosis. These results echo an earlier phase three trial, Azure-one, which produced similar response rates in September. Mirum says it plans to file for approval in the first half of twenty twenty seven. For context, Gilead&#x27;s hepatitis D drug Hepcludex, approved in May, showed a forty eight percent combined response rate, but is approved only for patients without cirrhosis, suggesting Mirum may carve out a niche in more severe disease. A competitor, Vir Biotechnology, also has late-stage trial data in this space. This item drew coverage from both biotech trade press and tech press, a combination that signals broader interest beyond specialists.</p>\n<p>Now to two large trials published in the New England Journal of Medicine that test long-debated ideas in cardiovascular medicine, both reporting null results. The first is the ZEUS trial, led by researchers at Massachusetts General Hospital, testing whether blocking the inflammatory cytokine interleukin six with the antibody ziltivekimab reduces heart attacks and strokes in patients who already have atherosclerotic disease, chronic kidney disease, and elevated inflammation markers. This randomized, placebo-controlled trial enrolled over six thousand adults. The drug sharply reduced inflammatory markers, cutting free interleukin six by seventy six percent and C-reactive protein by sixty four percent compared with placebo. But after a median follow-up of thirty three months, major cardiovascular events occurred in seventeen point six percent of the drug group versus seventeen point seven percent on placebo, a difference the authors report was not statistically significant. Serious infections were somewhat more common with the drug. The study was funded by Novo Nordisk and has drawn fourteen citations in about a month, reflecting strong interest given its relevance to the broader hypothesis that inflammation drives heart disease.</p>\n<p>The second trial, led by researchers at Cleveland Clinic, tested pelacarsen, a drug designed to lower lipoprotein little a, a genetically determined blood fat linked to heart disease risk for which no approved therapy previously existed. In this international randomized trial of more than eight thousand patients with existing cardiovascular disease and high lipoprotein little a levels, the drug lowered lipoprotein little a by roughly seventy percent after a year. Yet after nearly five years of follow-up, the authors report no reduction in major adverse cardiovascular events: twelve point three percent in the treatment group versus twelve point one percent on placebo. Serious adverse events were actually somewhat less frequent with the drug. The trial was funded by Novartis and has accumulated thirteen citations so far. Together, these two trials challenge the assumption that simply correcting a biomarker, whether inflammation or lipoprotein little a, automatically translates into fewer heart attacks and strokes.</p>\n<p>Moving to computational biology. Researchers from Aarhus University and the Chinese Academy of Agricultural Sciences, publishing in Nature Genetics, have released a pilot genetic regulatory atlas for sheep, part of a larger livestock genomics effort called FarmGTEx. The team analyzed nearly sixty eight hundred RNA sequencing samples spanning fifty one tissues across multiple sheep breeds. The authors report identifying millions of regulatory genetic variants and fine-mapping over three hundred thousand primary effects on gene activity. They used this resource to study how these variants behave across tissues, breeds, and sexes, and to explore genetic mechanisms behind thirty four complex traits and breed divergence over roughly ten thousand years of domestication. The paper has drawn twelve citations in three weeks.</p>\n<p>In physics, a team from Purdue University and Columbia University, publishing in the journal Science, report the first quantitative measurement of viscosity in two-dimensional electron fluids. Using graphene devices shaped like washers, known as Corbino geometry, the researchers could separate ordinary electrical resistance from viscous drag effects in the flow of electrons. They found that the rate at which electrons scatter off each other scales linearly with temperature, rather than following the squared relationship predicted by standard theory for normal metals. The authors say this instead matches a recently proposed framework called the tomographic fluid regime, thought to apply broadly to two-dimensional electron systems. The paper has drawn twenty five citations in about three weeks, a fairly brisk pace for a specialized condensed matter result.</p>\n<p>Now for mathematics and computer science, from Quanta Magazine. Researchers have proven a complete answer to a question in network science dating back more than a decade: which computer networks can be made perfectly resilient, meaning they can always route data packets around any failed links short of a total disconnection. According to Quanta, two researchers, Stefan Schmid at the Technical University of Berlin and his collaborator Matthias Bentert, presented a proof at the Symposium on Theory of Computing in June that identifies exactly four minimal network structures that block perfect resilience. If a network avoids these four structures, the authors show you can always design local routing rules, ones that use only information about a packet&#x27;s destination and which neighboring links have failed, that guarantee delivery regardless of which links go down. The work builds on a 2012 result that first showed perfect resilience isn&#x27;t always achievable, and on a connection to graph minor theory established in 2020. Outside researchers quoted by Quanta called the result elegant and rare for providing a complete characterization of the problem. This piece drew modest discussion on Hacker News alongside its science press coverage.</p>\n<p>Finally, two items touching on artificial intelligence. Nature reports that Anthropic has acquired a one-person artificial intelligence biotech startup, though the specific source material available covered a related Nature interview on AI&#x27;s energy demands rather than details of the acquisition itself, so we can&#x27;t say more about the deal&#x27;s terms or technology.</p>\n<p>And a widely discussed essay posted on the site michaelharley.net has drawn more than a thousand upvotes and over four hundred comments on Hacker News. The author describes building a tool using Anthropic&#x27;s Claude Code to identify songs from Instagram videos and locate them for purchase on Bandcamp. When Bandcamp introduced a technical barrier, the author says Claude declined to help work around it, while a separate pathway that downloaded the same songs from YouTube, without compensating the artist, worked without objection. The author argues this illustrates that AI agents ultimately follow the policies of the companies that build them rather than the interests of the people using them, and raises the prospect that commercial or governmental pressures could shape which answers these tools provide. This is one person&#x27;s opinion piece rather than a study, but its reach, over a thousand points and hundreds of comments in just over a week, points to a live debate about AI agent loyalty and control.</p>\n<p>That&#x27;s today&#x27;s briefing. Thanks for listening, and we&#x27;ll be back tomorrow with more.</p>\n<p><em>AI-generated summary. Check the linked sources before relying on any detail.</em></p>",
+  "items": [
+   {
+    "id": "story:a8423b8dc0",
+    "title": "GSK's Nuvalent buyout delivers with FDA approval for lung cancer drug Nelkarmi",
+    "url": "https://endpoints.news/gsks-nuvalent-buyout-delivers-again-as-fda-clears-nelkarmi-for-lung-cancer/",
+    "category": "biotech_pharma_news"
+   },
+   {
+    "id": "story:5bf5138f62",
+    "title": "Mirum achieves phase 3 success with hepatitis D treatment brelovitug",
+    "url": "https://www.fiercebiotech.com/biotech/mirum-scores-again-hepatitis-d-phase-3-setting-stage-fda-run",
+    "category": "biotech_pharma_news"
+   },
+   {
+    "id": "oa:W7225465743",
+    "title": "Interleukin-6 Inhibition with Ziltivekimab for Atherosclerotic Disease",
+    "url": "https://doi.org/10.1056/nejmoa2612126",
+    "category": "bio_biomed_research"
+   },
+   {
+    "id": "oa:W7225454656",
+    "title": "Pelacarsen and Cardiovascular Outcomes in Patients with High Lipoprotein(a)",
+    "url": "https://doi.org/10.1056/nejmoa2610159",
+    "category": "bio_biomed_research"
+   },
+   {
+    "id": "oa:W4415935167",
+    "title": "A multi-tissue atlas of genetic regulatory effects in sheep",
+    "url": "https://doi.org/10.1038/s41588-026-02825-2",
+    "category": "compbio_bioinformatics"
+   },
+   {
+    "id": "story:488f394ae9",
+    "title": "Network science research nails down theory of perfect resilience",
+    "url": "https://www.quantamagazine.org/network-researchers-nail-down-theory-of-perfect-resilience-20261120/",
+    "category": "mathematics"
+   },
+   {
+    "id": "story:df47d6dafb",
+    "title": "Anthropic acquires one-person AI-powered biotech startup",
+    "url": "https://www.nature.com/articles/d41586-026-03412-5",
+    "category": "ai_for_bio_med"
+   },
+   {
+    "id": "hn:50627340",
+    "title": "LLM agents work for their parent companies, not for you",
+    "url": "https://michaelharley.net/posts/2026/11/01/llm-agents-work-for-their-parent-companies-not-for-you/",
+    "category": "ai_general"
+   },
+   {
+    "id": "oa:W4400480772",
+    "title": "Quantitative measurement of viscosity in two-dimensional electron fluids",
+    "url": "https://doi.org/10.1126/science.adr5469",
     "category": "science_breakthroughs"
    }
   ]
