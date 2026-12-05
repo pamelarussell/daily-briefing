@@ -6139,5 +6139,90 @@
    "rss:43d6abf2de"
   ],
   "date": "2026-12-04"
+ },
+ {
+  "title": "Bayer strikes $3.1B ADC deal with Hansoh",
+  "keys": [
+   "url:https://biopharmadive.com/news/vertex-povetacicept-bayer-hansoh-jnj-proteologix-ideaya-kelso/875825",
+   "url:https://fiercebiotech.com/biotech/bayer-becomes-latest-big-pharma-head-hansoh-33b-deal-phase-1-adc",
+   "url:https://endpoints.news/bayer-goes-to-hansoh-for-adc-deal-worth-150m-up-front",
+   "url:https://statnews.com/2026/11/27/fda-vertex-povetacicept-kidney-capricor-duchenne-readout-newsletter",
+   "story:d0d78a0a93"
+  ],
+  "date": "2026-12-05"
+ },
+ {
+  "title": "Kymera's oral eczema drug meets Phase 2 goals, potential Dupixent challenger",
+  "keys": [
+   "url:https://fiercebiotech.com/biotech/kymeras-oral-eczema-drug-impresses-analysts-dupixent-phase-2-efficacy",
+   "url:https://biopharmadive.com/news/kymera-eczema-pill-phase2-data-protein-degrader-dupixent-ebglyss/875462",
+   "url:https://statnews.com/2026/11/23/biotech-news-a-big-win-for-potential-dupixent-competitor-eczema-treatment",
+   "url:https://endpoints.news/kymeras-stat6-degrader-clears-mid-stage-test-in-atopic-dermatitis",
+   "url:https://statnews.com/2026/11/23/kymera-therapeutics-eczema-trial-success-potential-dupixent-rival",
+   "story:1f4320d09f"
+  ],
+  "date": "2026-12-05"
+ },
+ {
+  "title": "HIV vaccine finally within reach thanks to super antibodies",
+  "keys": [
+   "url:https://nature.com/articles/d41586-026-03718-4",
+   "doi:10.1038/d41586-026-03718-4",
+   "url:https://nature.com/articles/d41586-026-03809-2",
+   "doi:10.1038/d41586-026-03809-2",
+   "story:39fc564e85"
+  ],
+  "date": "2026-12-05"
+ },
+ {
+  "title": "Release of virus-infected mosquitoes reduces dengue in children by significant margin",
+  "keys": [
+   "url:https://science.org/content/article/release-mosquitoes-infected-virus-fighting-bacteria-slashes-dengue-children",
+   "story:9700087982"
+  ],
+  "date": "2026-12-05"
+ },
+ {
+  "title": "Automated identification of individual birds by song enables multi-year recapture from passive acoustic monitoring data",
+  "keys": [
+   "url:https://doi.org/10.1038/s41592-026-03303-7",
+   "doi:10.1038/s41592-026-03303-7",
+   "pmid:https://pubmed.ncbi.nlm.nih.gov/42988871",
+   "oa:W4411759485"
+  ],
+  "date": "2026-12-05"
+ },
+ {
+  "title": "Fan Chang, Hong Liu, and Maio Liu Proved Chvátal’s 1972 conjecture",
+  "keys": [
+   "url:https://gilkalai.wordpress.com/2026/11/20/fan-chang-hong-liu-and-maio-liu-proved-chvatals-1972-conjecture",
+   "rss:b93b3c69a4"
+  ],
+  "date": "2026-12-05"
+ },
+ {
+  "title": "GPT-6 models demonstrate intrinsic protein-design capabilities",
+  "keys": [
+   "url:https://openai.com/index/gpt-6-models-demonstrate-intrinsic-protein-design-capabilities",
+   "hn:50634658"
+  ],
+  "date": "2026-12-05"
+ },
+ {
+  "title": "Does Task Framing Change How Claude Code Works? A Preliminary Study",
+  "keys": [
+   "url:https://xinyadu.github.io/blog/claude-code-sabotage.html",
+   "hn:50676390"
+  ],
+  "date": "2026-12-05"
+ },
+ {
+  "title": "Optimal learning of quantum channels in diamond distance",
+  "keys": [
+   "url:https://doi.org/10.1038/s41567-026-03499-7",
+   "doi:10.1038/s41567-026-03499-7",
+   "oa:W4417295272"
+  ],
+  "date": "2026-12-05"
  }
 ]
