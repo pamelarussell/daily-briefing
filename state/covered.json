@@ -6224,5 +6224,109 @@
    "oa:W4417295272"
   ],
   "date": "2026-12-05"
+ },
+ {
+  "title": "Summit's ivonescimab beats Keytruda in global lung cancer trial, claims lung cancer drug superiority",
+  "keys": [
+   "url:https://biopharmadive.com/news/summit-ivonescimab-harmoni3-lung-cancer-results/875856",
+   "url:https://endpoints.news/in-a-first-summit-says-ivonescimab-beat-keytruda-in-global-lung-cancer-trial",
+   "url:https://sciencenews.org/article/space-nuclear-explosion-satellites",
+   "url:https://statnews.com/2026/11/30/summit-therapeutics-drug-lung-cancer-keytruda-results",
+   "url:https://biopharmadive.com/news/summit-akeso-fda-ivonescimab-reject-egfr-lung-cancer/874745",
+   "story:a8b2d96606"
+  ],
+  "date": "2026-12-06"
+ },
+ {
+  "title": "Lilly buys LoQus23 for up to $725M targeting Huntington's disease with AI-designed therapies",
+  "keys": [
+   "url:https://fiercebiotech.com/biotech/eli-lilly-inks-725m-loqus23-deal-zero-huntingtons-target",
+   "url:https://biopharmadive.com/news/lilly-loqus-huntingtons-drug-acquisition-deal/875448",
+   "url:https://endpoints.news/lilly-buys-huntingtons-startup-loqus23-for-up-to-725m",
+   "story:dcbf119e56"
+  ],
+  "date": "2026-12-06"
+ },
+ {
+  "title": "A spatiotemporal cancer cell trajectory underlies glioblastoma heterogeneity",
+  "keys": [
+   "url:https://doi.org/10.1038/s41586-026-11234-8",
+   "doi:10.1038/s41586-026-11234-8",
+   "pmid:https://pubmed.ncbi.nlm.nih.gov/42983086",
+   "oa:W4410357547"
+  ],
+  "date": "2026-12-06"
+ },
+ {
+  "title": "Prevalence of Silent Atherosclerosis across Adult Life",
+  "keys": [
+   "url:https://doi.org/10.1056/nejmoa2609059",
+   "doi:10.1056/nejmoa2609059",
+   "pmid:https://pubmed.ncbi.nlm.nih.gov/42670946",
+   "oa:W7204669163"
+  ],
+  "date": "2026-12-06"
+ },
+ {
+  "title": "A human single-cell atlas identifies OLR1+ scar-associated macrophages as a potential therapeutic target for chronic liver disease",
+  "keys": [
+   "url:https://doi.org/10.1038/s41588-026-02774-w",
+   "doi:10.1038/s41588-026-02774-w",
+   "pmid:https://pubmed.ncbi.nlm.nih.gov/42806145",
+   "oa:W7214680916"
+  ],
+  "date": "2026-12-06"
+ },
+ {
+  "title": "The polynomial Hirsch conjecture is false [pdf]",
+  "keys": [
+   "url:https://github.com/openai/math/blob/main/preprints/Superpolynomial-graph-diameter-of-simple-polytopes-November-24-2026/paper.pdf",
+   "hn:50644980"
+  ],
+  "date": "2026-12-06"
+ },
+ {
+  "title": "Anthropic's breakthrough in cryptography cryptanalysis sparks debate about quantum computing threats and encryption security",
+  "keys": [
+   "url:https://nature.com/articles/d41586-026-03913-3",
+   "doi:10.1038/d41586-026-03913-3",
+   "url:https://nature.com/articles/d41586-026-03927-x",
+   "doi:10.1038/d41586-026-03927-x",
+   "url:https://theverge.com/ai-artificial-intelligence/1047388/a-mystery-cybersecurity-paper-is-sowing-panic-in-the-ai-world",
+   "url:https://npr.org/2026/11/30/nx-s1-6058206/anthropic-ai-lattice-advanced-encryption",
+   "url:https://wired.com/story/anthropic-lattice-post-quantum-encryption-research",
+   "url:https://technologyreview.com/2026/11/30/1150115/explain-ai-potential-threat-encryption",
+   "url:https://nature.com/articles/d41586-026-03875-6",
+   "doi:10.1038/d41586-026-03875-6",
+   "url:https://cirg.org/statements/1",
+   "hn:50707834",
+   "url:https://twitter.com/AndrewCurran_/status/2127127873802911864",
+   "hn:50691466",
+   "url:https://statnews.com/2026/11/26/fertility-advance-engineered-protein-stabilizes-chromosomes-in-aging-eggs",
+   "url:https://nature.com/articles/d41586-026-03874-7",
+   "doi:10.1038/d41586-026-03874-7",
+   "story:7a47b5d7af"
+  ],
+  "date": "2026-12-06"
+ },
+ {
+  "title": "NASA and ESA asteroid deflection experiment creates stadium-sized crater; successful planetary defense test",
+  "keys": [
+   "url:https://bbc.co.uk/news/videos/cmjwjnxp2jgno?at_medium=RSS&at_campaign=rss",
+   "url:https://arstechnica.com/space/2026/11/europes-hera-mission-returns-to-the-chaotic-scene-of-a-cosmic-smashup",
+   "url:https://bbc.co.uk/news/videos/cwe9kxpgz2kpo?at_medium=RSS&at_campaign=rss",
+   "url:https://nytimes.com/2026/11/25/science/hera-nasa-photos-dart-asteroid.html",
+   "url:https://science.org/content/article/when-humans-walloped-asteroid-we-left-stadium-size-crater",
+   "story:03b5956a6c"
+  ],
+  "date": "2026-12-06"
+ },
+ {
+  "title": "Code-driven AI illustrations are more useful than images from dedicated image models",
+  "keys": [
+   "url:https://simonwillison.net/2026/Nov/28/code-driven-ai-illustrations",
+   "rss:71c7aad5f1"
+  ],
+  "date": "2026-12-06"
  }
 ]
