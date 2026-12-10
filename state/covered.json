@@ -6556,5 +6556,117 @@
    "hn:50757517"
   ],
   "date": "2026-12-09"
+ },
+ {
+  "title": "Heidi Overton's FDA nomination pulled by White House",
+  "keys": [
+   "url:https://biopharmadive.com/news/white-house-withdraw-heidi-overton-fda-commissioner-nomination/874961",
+   "url:https://fiercebiotech.com/pharma/overtons-fda-nomination-has-been-pulled-white-house",
+   "url:https://nytimes.com/2026/11/17/us/overton-fda-nomination-withdrawn.html",
+   "url:https://statnews.com/2026/11/17/heidi-overton-fda-commissioner-nomination-withdrawn",
+   "url:https://endpoints.news/white-house-pulls-fda-nominee-overton-amid-uncertain-senate-support",
+   "story:822aa00cca"
+  ],
+  "date": "2026-12-10"
+ },
+ {
+  "title": "Helus Pharma notches successful Phase 3 depression readout with chemically modified psychedelic",
+  "keys": [
+   "url:https://endpoints.news/helus-pharma-notches-successful-phase-3-depression-readout",
+   "url:https://fiercebiotech.com/biotech/helus-touts-ph-3-win-its-chemically-modified-psychedelic-depression",
+   "story:b7d79c1889"
+  ],
+  "date": "2026-12-10"
+ },
+ {
+  "title": "72-hour fasting can reset your immune system, USC study shows",
+  "keys": [
+   "url:https://scienceinhand.com/72-hour-fasting-can-reset-your-entire-immune-system-usc-study-shows",
+   "hn:50647158"
+  ],
+  "date": "2026-12-10"
+ },
+ {
+  "title": "IsoVEM: Accurate and robust isotropic reconstruction with defects section inpainting for volume electron microscopy",
+  "keys": [
+   "url:https://doi.org/10.1016/j.str.2026.10.015",
+   "doi:10.1016/j.str.2026.10.015",
+   "pmid:https://pubmed.ncbi.nlm.nih.gov/43085357",
+   "oa:W4388939015"
+  ],
+  "date": "2026-12-10"
+ },
+ {
+  "title": "AI claims another maths breakthrough as Poincaré conjecture falls to AI",
+  "keys": [
+   "url:https://nature.com/articles/d41586-026-03994-0",
+   "doi:10.1038/d41586-026-03994-0",
+   "url:https://nature.com/articles/d41586-026-03876-5",
+   "doi:10.1038/d41586-026-03876-5",
+   "url:https://science.org/content/article/inside-global-effort-make-sense-ai-s-massive-riemann-proof",
+   "url:https://nature.com/articles/d41586-026-03854-x",
+   "doi:10.1038/d41586-026-03854-x",
+   "url:https://nature.com/articles/d41586-026-03835-0",
+   "doi:10.1038/d41586-026-03835-0",
+   "url:https://wired.com/story/ai-solved-maths-most-famous-problem",
+   "url:https://sciencenews.org/article/riemann-hypothesis-solved-math-ai",
+   "url:https://xenaproject.wordpress.com/2026/11/12/and-the-proof-is-checked-in-lean",
+   "hn:50515058",
+   "url:https://cr.yp.to/proofs/falseccp.html",
+   "hn:50667989",
+   "url:https://pengowray.github.io/riemann-zeta-proof-visualizer",
+   "hn:50606499",
+   "story:646ccdb8bd"
+  ],
+  "date": "2026-12-10"
+ },
+ {
+  "title": "Sage-Med: Scaling Medical Multimodal Intelligence",
+  "keys": [
+   "url:https://arxiv.org/abs/2611.34575",
+   "arxiv:2611.34575",
+   "hf:2611.34575"
+  ],
+  "date": "2026-12-10"
+ },
+ {
+  "title": "OpenAI and Anthropic found 'weaknesses' in internet cryptography",
+  "keys": [
+   "url:https://theverge.com/ai-artificial-intelligence/1050928/openai-anthropic-weaknesses-internet-cryptography",
+   "url:https://anthropic.com/news/joint-statement-cryptography",
+   "hn:50775641",
+   "url:https://lists.zx2c4.com/pipermail/wireguard/2026-December/009817.html",
+   "hn:50736464",
+   "url:https://nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4662430/nsa-advises-immediate-transition-to-post-quantum-cryptography-to-protect-nation",
+   "hn:50730738",
+   "url:https://blog.cloudflare.com/project-quantum-leap",
+   "hn:50744609",
+   "url:https://tailscale.com/blog/pqc-key-exchange",
+   "hn:50750276",
+   "url:https://openai.com/index/joint-statement-post-quantum-cryptography",
+   "hn:50740554",
+   "story:aa094c6772"
+  ],
+  "date": "2026-12-10"
+ },
+ {
+  "title": "El Niño drives severe weather globally with record impacts on wildlife",
+  "keys": [
+   "url:https://bbc.co.uk/weather/articles/cvlyj1px1kggo?at_medium=RSS&at_campaign=rss",
+   "url:https://arstechnica.com/science/2026/12/record-breaking-el-nino-could-wreak-havoc-well-into-2027",
+   "url:https://nytimes.com/2026/12/04/climate/peru-anchovies-seafood-industry.html",
+   "url:https://bbc.co.uk/weather/articles/ck4gn6504462o?at_medium=RSS&at_campaign=rss",
+   "url:https://nature.com/articles/d41586-026-03976-2",
+   "doi:10.1038/d41586-026-03976-2",
+   "url:https://nature.com/articles/d41586-026-03917-z",
+   "doi:10.1038/d41586-026-03917-z",
+   "url:https://nature.com/articles/d41586-026-03974-4",
+   "doi:10.1038/d41586-026-03974-4",
+   "url:https://arstechnica.com/science/2026/12/earth-just-spent-a-full-week-above-2-c-of-warming-for-the-first-time",
+   "url:https://sciencenews.org/article/super-el-nino-historic-effect-hurricane",
+   "url:https://sciencenews.org/article/el-nino-climate-change-california",
+   "story:a71b60cf74"
+  ],
+  "date": "2026-12-10"
  }
 ]
