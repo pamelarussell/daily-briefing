@@ -6668,5 +6668,89 @@
    "story:a71b60cf74"
   ],
   "date": "2026-12-10"
+ },
+ {
+  "title": "Ebola outbreak in Congo reaches critical scale with over 6,000 deaths",
+  "keys": [
+   "url:https://statnews.com/2026/12/06/ebola-congo-relief-supply-workers-killed-armed-attack",
+   "url:https://statnews.com/2026/11/30/ebola-outbreak-congo-6000-deaths-health-worker-attacks",
+   "story:f5c1724c1e"
+  ],
+  "date": "2026-12-12"
+ },
+ {
+  "title": "Lilly and Biolojic Design Launch Up-to-$1B+ Multi-Specific Antibody Collaboration",
+  "keys": [
+   "url:https://genengnews.com/topics/drug-discovery/lilly-biolojic-design-launch-up-to-1b-multi-specific-antibody-collaboration",
+   "story:3b061c494c"
+  ],
+  "date": "2026-12-12"
+ },
+ {
+  "title": "Alzheimer’s disease genetics converges on microglial and neuronal dysregulation",
+  "keys": [
+   "url:https://doi.org/10.1038/s41586-026-11206-y",
+   "doi:10.1038/s41586-026-11206-y",
+   "pmid:https://pubmed.ncbi.nlm.nih.gov/42951976",
+   "oa:W7224127212"
+  ],
+  "date": "2026-12-12"
+ },
+ {
+  "title": "UNC13A splice correction rescues synaptic dysfunction induced by TDP-43 loss",
+  "keys": [
+   "url:https://doi.org/10.1038/s41586-026-11256-2",
+   "doi:10.1038/s41586-026-11256-2",
+   "pmid:https://pubmed.ncbi.nlm.nih.gov/43015463",
+   "oa:W7223486884"
+  ],
+  "date": "2026-12-12"
+ },
+ {
+  "title": "Multiancestry genome-wide association and integrative multiomics analyses implicate key pathways in endometriosis",
+  "keys": [
+   "url:https://doi.org/10.1038/s41588-026-02810-9",
+   "doi:10.1038/s41588-026-02810-9",
+   "pmid:https://pubmed.ncbi.nlm.nih.gov/43064779",
+   "oa:W4404845531"
+  ],
+  "date": "2026-12-12"
+ },
+ {
+  "title": "Atomic functional site scaffolding in biopolymers with RFdiffusion3",
+  "keys": [
+   "url:https://doi.org/10.1126/science.aeh2982",
+   "doi:10.1126/science.aeh2982",
+   "pmid:https://pubmed.ncbi.nlm.nih.gov/42879533",
+   "oa:W7222305884"
+  ],
+  "date": "2026-12-12"
+ },
+ {
+  "title": "Making open-source models reliable research assistants for mathematicians",
+  "keys": [
+   "url:https://hy.tencent.ai/research/hymath?langVersion=en",
+   "hn:50784883"
+  ],
+  "date": "2026-12-12"
+ },
+ {
+  "title": "Dual proofs of legendary Riemann hypothesis stun mathematicians",
+  "keys": [
+   "url:https://nature.com/articles/d41586-026-03853-y",
+   "doi:10.1038/d41586-026-03853-y",
+   "story:4b80320098"
+  ],
+  "date": "2026-12-12"
+ },
+ {
+  "title": "Four-Loop Nonsinglet Splitting Functions in QCD",
+  "keys": [
+   "url:https://doi.org/10.1103/sgtd-c4zg",
+   "doi:10.1103/sgtd-c4zg",
+   "pmid:https://pubmed.ncbi.nlm.nih.gov/43139594",
+   "oa:W7153971573"
+  ],
+  "date": "2026-12-12"
  }
 ]
