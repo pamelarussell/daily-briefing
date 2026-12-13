@@ -6752,5 +6752,89 @@
    "oa:W7153971573"
   ],
   "date": "2026-12-12"
+ },
+ {
+  "title": "Capricor Therapeutics' Duchenne cell therapy rejected again by FDA amid data integrity concerns",
+  "keys": [
+   "url:https://endpoints.news/capricor-says-it-will-challenge-fdas-rejection-of-duchenne-therapy",
+   "url:https://fiercebiotech.com/biotech/capricor-weathers-second-dmd-cell-therapy-snub-fda-alleges-serious-data-integrity-concerns",
+   "url:https://endpoints.news/optum-rx-ceo-bets-people-are-ready-to-shop-for-their-prescriptions",
+   "url:https://biopharmadive.com/news/capricor-fda-duchenne-cell-therapy-deramiocel/875384",
+   "url:https://endpoints.news/capricors-duchenne-therapy-is-rejected-again-as-fda-cites-significant-issues-with-trial",
+   "url:https://statnews.com/2026/11/20/fda-rejects-capricor-duchenne-therapy",
+   "story:651056c8ce"
+  ],
+  "date": "2026-12-13"
+ },
+ {
+  "title": "FDA approves first drug for CNS lymphoma; Ono's Deciphera wins FDA's first approval for rare CNS cancer",
+  "keys": [
+   "url:https://statnews.com/2026/12/04/biotech-news-fda-approves-first-drug-for-cns-lymphoma",
+   "url:https://endpoints.news/onos-deciphera-wins-fdas-first-approval-for-rare-cns-cancer",
+   "story:1a481b0901"
+  ],
+  "date": "2026-12-13"
+ },
+ {
+  "title": "Bacteria linked to inflammatory bowel disease identified with help from gamers",
+  "keys": [
+   "url:https://today.ucsd.edu/story/bacteria-linked-to-inflammatory-bowel-disease-identified-with-help-from-millions-of-gamers",
+   "hn:50720734"
+  ],
+  "date": "2026-12-13"
+ },
+ {
+  "title": "Disease-associated loci share properties with response eQTLs under common environmental exposures",
+  "keys": [
+   "url:https://doi.org/10.1016/j.xgen.2026.101383",
+   "doi:10.1016/j.xgen.2026.101383",
+   "pmid:https://pubmed.ncbi.nlm.nih.gov/42810334",
+   "oa:W4410063123"
+  ],
+  "date": "2026-12-13"
+ },
+ {
+  "title": "Anonymous Lean proof of resolution of singularities",
+  "keys": [
+   "url:https://math.ias.edu/~bhatt/resolutions/index.html",
+   "hn:50790089"
+  ],
+  "date": "2026-12-13"
+ },
+ {
+  "title": "Seawolf launches with $100M for non-viral gene therapy using AI",
+  "keys": [
+   "url:https://statnews.com/2026/11/16/versant-lilly-put-100-million-behind-new-startup-aimed-at-solving-one-of-gene-therapys-thorniest-issues",
+   "url:https://endpoints.news/seawolf-launches-with-100m-to-make-non-viral-gene-therapies",
+   "url:https://biopharmadive.com/news/seawolf-therapeutics-dna-versant-startup-financing/874465",
+   "story:7e66abe489"
+  ],
+  "date": "2026-12-13"
+ },
+ {
+  "title": "Did AI rediscover a cryptographic attack NSA had known since 2015?",
+  "keys": [
+   "url:https://an.dywa.ng/ecc.html",
+   "hn:50762585"
+  ],
+  "date": "2026-12-13"
+ },
+ {
+  "title": "Gaia telescope spots 26 hidden black holes through stellar motion tracking",
+  "keys": [
+   "url:https://sciencenews.org/article/gaia-spotted-26-hidden-black-holes-star",
+   "url:https://nature.com/articles/d41586-026-03929-9",
+   "doi:10.1038/d41586-026-03929-9",
+   "story:cdabbef104"
+  ],
+  "date": "2026-12-13"
+ },
+ {
+  "title": "Bugs and not bugs in DESeq2 and edgeR",
+  "keys": [
+   "url:https://liorpachter.wordpress.com/2026/12/06/bugs-and-not-bugs-in-deseq2-and-edger",
+   "rss:16a63ba7ce"
+  ],
+  "date": "2026-12-13"
  }
 ]
