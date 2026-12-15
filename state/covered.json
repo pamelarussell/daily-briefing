@@ -6836,5 +6836,94 @@
    "rss:16a63ba7ce"
   ],
   "date": "2026-12-13"
+ },
+ {
+  "title": "Hamiltonicity of expanders: optimal bounds and applications",
+  "keys": [
+   "url:https://doi.org/10.1017/fmp.2026.10039",
+   "doi:10.1017/fmp.2026.10039",
+   "oa:W4391767055"
+  ],
+  "date": "2026-12-15"
+ },
+ {
+  "title": "G2PT: a genotype–phenotype transformer to assess and explain polygenic risk",
+  "keys": [
+   "url:https://doi.org/10.1186/s13059-026-04327-0",
+   "doi:10.1186/s13059-026-04327-0",
+   "pmid:https://pubmed.ncbi.nlm.nih.gov/40291728",
+   "oa:W4403731942"
+  ],
+  "date": "2026-12-15"
+ },
+ {
+  "title": "A multimodal foundation model for molecular and morphologic data in oncology",
+  "keys": [
+   "url:https://doi.org/10.1038/s43018-026-01252-w",
+   "doi:10.1038/s43018-026-01252-w",
+   "pmid:https://pubmed.ncbi.nlm.nih.gov/43064800",
+   "oa:W4406956880"
+  ],
+  "date": "2026-12-15"
+ },
+ {
+  "title": "Biogen Reports Mixed Results in Lupus Trials with One Phase 3 Success, Two Failures",
+  "keys": [
+   "url:https://fiercebiotech.com/biotech/biogen-cushions-twin-phase-3-systemic-lupus-failures-cutaneous-win",
+   "url:https://fiercebiotech.com/biotech/ono-pharma-remains-committed-alzheimers-pill-despite-phase-2-fail",
+   "url:https://biopharmadive.com/news/biogen-lupus-results-litifilimab-clinical-trial/876253",
+   "url:https://endpoints.news/flagships-pioneering-medicines-enters-clinic-with-rhythm-like-obesity-drug",
+   "url:https://endpoints.news/biogen-reports-two-phase-3-failures-in-systemic-lupus-success-in-skin-targeting-lupus",
+   "url:https://statnews.com/2026/12/03/biogen-lupus-drug-litifilimab-trial-mixed-results",
+   "story:d8c8b073fb"
+  ],
+  "date": "2026-12-15"
+ },
+ {
+  "title": "Shionogi to Buy F2G for $800M Upfront, Doubling Down on Late-Stage Antifungal Candidate",
+  "keys": [
+   "url:https://fiercebiotech.com/biotech/shionogi-buy-f2g-800m-doubling-down-late-stage-antifungal-candidate",
+   "url:https://biopharmadive.com/news/shionogi-acquisition-f2g-olorofim-antifungal-aspergillus/875972",
+   "url:https://endpoints.news/shionogi-to-buy-out-antifungal-partner-f2g-for-up-to-1-55b",
+   "story:99009293ed"
+  ],
+  "date": "2026-12-15"
+ },
+ {
+  "title": "The RNAdecayCafe atlas of RNA half-life estimates across multiple human cell lines",
+  "keys": [
+   "url:https://doi.org/10.1101/gr.282756.126",
+   "doi:10.1101/gr.282756.126",
+   "pmid:https://pubmed.ncbi.nlm.nih.gov/43078604",
+   "oa:W4413395379"
+  ],
+  "date": "2026-12-15"
+ },
+ {
+  "title": "Single-nucleus proteomics reveals proteins regulating LPS-induced nucleocytoplasmic transport in macrophages",
+  "keys": [
+   "url:https://doi.org/10.1186/s13059-026-04367-6",
+   "doi:10.1186/s13059-026-04367-6",
+   "pmid:https://pubmed.ncbi.nlm.nih.gov/38948785",
+   "oa:W4399781671"
+  ],
+  "date": "2026-12-15"
+ },
+ {
+  "title": "Generalizable equivariant diffusion models for non-Abelian lattice gauge theory",
+  "keys": [
+   "url:https://doi.org/10.1103/lhpb-v7q7",
+   "doi:10.1103/lhpb-v7q7",
+   "oa:W7125985167"
+  ],
+  "date": "2026-12-15"
+ },
+ {
+  "title": "On Donald Knuth’s lecture “Claude and The Art of Computer Programming”",
+  "keys": [
+   "url:https://lesswrong.com/posts/g4fRpj6S9joAhSkWk/donald-knuth-near-the-end",
+   "hn:50809071"
+  ],
+  "date": "2026-12-15"
  }
 ]
