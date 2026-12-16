@@ -6925,5 +6925,87 @@
    "hn:50809071"
   ],
   "date": "2026-12-15"
+ },
+ {
+  "title": "Jazz Pharmaceuticals reports promising data for $820M rare epilepsy drug",
+  "keys": [
+   "url:https://endpoints.news/jazz-says-epilepsy-drug-achieved-profound-reduction-in-seizures-in-early-study",
+   "url:https://statnews.com/2026/12/04/jazz-pharmaceuticals-kcnt1-epilepsy-drug-phase-1-trial-results",
+   "story:5bee9a1f7e"
+  ],
+  "date": "2026-12-16"
+ },
+ {
+  "title": "A gut–brain sensory-motor circuit regulates sugar ingestion in Drosophila",
+  "keys": [
+   "url:https://doi.org/10.1038/s41586-026-11315-8",
+   "doi:10.1038/s41586-026-11315-8",
+   "pmid:https://pubmed.ncbi.nlm.nih.gov/43086442",
+   "oa:W4402179001"
+  ],
+  "date": "2026-12-16"
+ },
+ {
+  "title": "Single-cell variant-to-enhancer-to-gene map for coronary artery disease",
+  "keys": [
+   "url:https://doi.org/10.1038/s41586-026-11275-z",
+   "doi:10.1038/s41586-026-11275-z",
+   "pmid:https://pubmed.ncbi.nlm.nih.gov/43086439",
+   "oa:W4404364922"
+  ],
+  "date": "2026-12-16"
+ },
+ {
+  "title": "Symmetries and continuous attractors in disordered neural circuits",
+  "keys": [
+   "url:https://doi.org/10.1038/s41593-026-02452-4",
+   "doi:10.1038/s41593-026-02452-4",
+   "pmid:https://pubmed.ncbi.nlm.nih.gov/42875514",
+   "oa:W7221773927"
+  ],
+  "date": "2026-12-16"
+ },
+ {
+  "title": "With a counterexample, mathematicians show it's an unfair world",
+  "keys": [
+   "url:https://quantamagazine.org/with-a-counterexample-mathematicians-show-that-its-an-unfair-world-20261202",
+   "story:1f9d98a39a"
+  ],
+  "date": "2026-12-16"
+ },
+ {
+  "title": "Tracking Diseases Cured by AI",
+  "keys": [
+   "url:https://diseasescuredbyai.com",
+   "hn:50657307"
+  ],
+  "date": "2026-12-16"
+ },
+ {
+  "title": "Anthropic's cryptography breakthrough is kind of fine, actually",
+  "keys": [
+   "url:https://technologyreview.com/2026/12/01/1150237/anthropics-bombshell-cryptography-breakthrough-is-kind-of-fine-actually",
+   "story:bd0ad0ab08"
+  ],
+  "date": "2026-12-16"
+ },
+ {
+  "title": "Cracked: researchers solve the paradox of eggshells' strength",
+  "keys": [
+   "url:https://nature.com/articles/d41586-026-03931-1",
+   "doi:10.1038/d41586-026-03931-1",
+   "url:https://nature.com/articles/d41586-026-03990-4",
+   "doi:10.1038/d41586-026-03990-4",
+   "story:fb7fe35253"
+  ],
+  "date": "2026-12-16"
+ },
+ {
+  "title": "After the Lead Detonation in Iowa",
+  "keys": [
+   "url:https://science.org/content/blog-post/after-lead-detonation-iowa",
+   "rss:660283aa3f"
+  ],
+  "date": "2026-12-16"
  }
 ]
