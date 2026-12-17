@@ -7007,5 +7007,85 @@
    "rss:660283aa3f"
   ],
   "date": "2026-12-16"
+ },
+ {
+  "title": "FDA delays Vertex kidney disease drug decision by 3 months but analysts remain bullish",
+  "keys": [
+   "url:https://fiercebiotech.com/biotech/fda-delays-vertex-kidney-disease-drug-decision-3-months-analysts-remain-bullish",
+   "story:3b1d88e0c4"
+  ],
+  "date": "2026-12-17"
+ },
+ {
+  "title": "Performance of intracortical microelectrode arrays in people with implanted brain–computer interfaces over a 20-year period",
+  "keys": [
+   "url:https://doi.org/10.1038/s41591-026-04530-3",
+   "doi:10.1038/s41591-026-04530-3",
+   "pmid:https://pubmed.ncbi.nlm.nih.gov/43099185",
+   "oa:W4411940639"
+  ],
+  "date": "2026-12-17"
+ },
+ {
+  "title": "Topographic structure and function of locus coeruleus noradrenaline neurons",
+  "keys": [
+   "url:https://doi.org/10.1038/s41586-026-11026-0",
+   "doi:10.1038/s41586-026-11026-0",
+   "pmid:https://pubmed.ncbi.nlm.nih.gov/42749800",
+   "oa:W7213401690"
+  ],
+  "date": "2026-12-17"
+ },
+ {
+  "title": "Exercise may increase muscle size primarily by reducing protein breakdown",
+  "keys": [
+   "url:https://cell.com/iscience/fulltext/S2589-0042(26)03807-1",
+   "hn:50773964"
+  ],
+  "date": "2026-12-17"
+ },
+ {
+  "title": "K-theory and localizing invariants of large categories",
+  "keys": [
+   "url:https://doi.org/10.5802/pmihes.32",
+   "doi:10.5802/pmihes.32",
+   "oa:W4398192766"
+  ],
+  "date": "2026-12-17"
+ },
+ {
+  "title": "Compressive Bayesian non-negative matrix factorization for mutational signatures analysis",
+  "keys": [
+   "url:https://doi.org/10.1093/biomtc/ujag195",
+   "doi:10.1093/biomtc/ujag195",
+   "pmid:https://pubmed.ncbi.nlm.nih.gov/43137452",
+   "oa:W4394947118"
+  ],
+  "date": "2026-12-17"
+ },
+ {
+  "title": "Scaling medical imaging report generation with multimodal reinforcement learning",
+  "keys": [
+   "url:https://doi.org/10.1038/s41467-026-78767-4",
+   "doi:10.1038/s41467-026-78767-4",
+   "oa:W7125821286"
+  ],
+  "date": "2026-12-17"
+ },
+ {
+  "title": "Dario Amodei wants to destroy open LLMs through the TRACE Act?",
+  "keys": [
+   "url:https://impidev.substack.com/p/anthropic-ceo-dario-amodei-wants",
+   "hn:50852005"
+  ],
+  "date": "2026-12-17"
+ },
+ {
+  "title": "Gaia unveils two-billion-star map of our galaxy and beyond",
+  "keys": [
+   "url:https://esa.int/articles/about-us/directorates/science/gaia/gaia-unveils-two-billion-star-map-of-our-galaxy-and-beyond",
+   "hn:50780204"
+  ],
+  "date": "2026-12-17"
  }
 ]
