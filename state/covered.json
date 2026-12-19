@@ -7167,5 +7167,74 @@
    "hn:50773150"
   ],
   "date": "2026-12-18"
+ },
+ {
+  "title": "Single-cell atlas of transcriptomic vulnerability across brain disorders",
+  "keys": [
+   "url:https://doi.org/10.1038/s41586-025-09573-z",
+   "doi:10.1038/s41586-025-09573-z",
+   "pmid:https://pubmed.ncbi.nlm.nih.gov/42778699",
+   "oa:W7214093958"
+  ],
+  "date": "2026-12-19"
+ },
+ {
+  "title": "Population-scale ancestral recombination graphs with tskit 1.0",
+  "keys": [
+   "url:https://doi.org/10.1038/s41592-026-03325-1",
+   "doi:10.1038/s41592-026-03325-1",
+   "pmid:https://pubmed.ncbi.nlm.nih.gov/42957790",
+   "oa:W7128607052"
+  ],
+  "date": "2026-12-19"
+ },
+ {
+  "title": "The abc conjecture [pdf]",
+  "keys": [
+   "url:https://github.com/openai/math/blob/main/preprints/The-abc-conjecture-December-11-2026/paper.pdf",
+   "hn:50867875"
+  ],
+  "date": "2026-12-19"
+ },
+ {
+  "title": "On-premise medical AI agents for reliable clinical decision-making",
+  "keys": [
+   "url:https://doi.org/10.1038/s41591-026-04609-x",
+   "doi:10.1038/s41591-026-04609-x",
+   "pmid:https://pubmed.ncbi.nlm.nih.gov/42744896",
+   "oa:W7213330729"
+  ],
+  "date": "2026-12-19"
+ },
+ {
+  "title": "OpenAI's water and power consumption numbers reveal AI's massive infrastructure demands",
+  "keys": [
+   "url:https://theverge.com/report/1055225/openai-chatgpt-water-electricity-disclosures",
+   "url:https://wired.com/story/openai-power-users-water-and-energy-use",
+   "url:https://nature.com/articles/d41586-026-04017-8",
+   "doi:10.1038/d41586-026-04017-8",
+   "url:https://nature.com/articles/d41586-026-04049-0",
+   "doi:10.1038/d41586-026-04049-0",
+   "story:fffbdb0647"
+  ],
+  "date": "2026-12-19"
+ },
+ {
+  "title": "Measurements of Z -Boson Pair Entanglement in Decays of Higgs Bosons at the ATLAS Experiment",
+  "keys": [
+   "url:https://doi.org/10.1103/y1nh-1b82",
+   "doi:10.1103/y1nh-1b82",
+   "pmid:https://pubmed.ncbi.nlm.nih.gov/42789880",
+   "oa:W7168802647"
+  ],
+  "date": "2026-12-19"
+ },
+ {
+  "title": "GPT-6.3 Astra is a beast at video creation and 3D modeling",
+  "keys": [
+   "url:https://simonwillison.net/2026/Dec/13/astra-is-a-beast",
+   "rss:ee9a46c1cd"
+  ],
+  "date": "2026-12-19"
  }
 ]
