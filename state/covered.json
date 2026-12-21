@@ -7305,5 +7305,89 @@
    "hn:50832741"
   ],
   "date": "2026-12-20"
+ },
+ {
+  "title": "FDA approves Grail's multi-cancer detection blood test",
+  "keys": [
+   "url:https://nytimes.com/2026/12/15/business/cancer-detection-blood-test-grail.html",
+   "url:https://sciencenews.org/article/fda-galleri-multicancer-detection-blood-test",
+   "url:https://statnews.com/2026/12/15/fda-grants-broad-approval-to-grail-cancer-detection-blood-test",
+   "url:https://endpoints.news/fda-approves-grails-multi-cancer-test",
+   "story:b9b131f325"
+  ],
+  "date": "2026-12-21"
+ },
+ {
+  "title": "Merck's anti-TL1A drug succeeds in Phase 3 ulcerative colitis study",
+  "keys": [
+   "url:https://endpoints.news/mercks-anti-tl1a-drug-succeeds-in-phase-3-uc-study-fails-mid-stage-arthritis-trial",
+   "url:https://statnews.com/2026/12/10/new-cardiovascular-disease-prevention-guidelines-infancy-to-old-age",
+   "story:391b09ce55"
+  ],
+  "date": "2026-12-21"
+ },
+ {
+  "title": "Progenitors of CRISPR gene therapy face safety scrutiny after patient death",
+  "keys": [
+   "url:https://endpoints.news/details-about-gene-therapy-death-raise-questions-about-brain-targeting-approach",
+   "url:https://nytimes.com/2026/12/04/science/brain-gene-therapy-death.html",
+   "story:30c1733f42"
+  ],
+  "date": "2026-12-21"
+ },
+ {
+  "title": "Ancient DNA shows no sign of modern dog breeds until the Middle Ages",
+  "keys": [
+   "url:https://arstechnica.com/science/2026/12/europes-dog-breeds-can-be-traced-back-to-the-middle-ages",
+   "hn:50851402"
+  ],
+  "date": "2026-12-21"
+ },
+ {
+  "title": "Immune signatures of common exposures through co-occurrence of T-cell receptors in tens of thousands of donors",
+  "keys": [
+   "url:https://doi.org/10.3389/fimmu.2026.1944643",
+   "doi:10.3389/fimmu.2026.1944643",
+   "pmid:https://pubmed.ncbi.nlm.nih.gov/42827948",
+   "oa:W7213552506"
+  ],
+  "date": "2026-12-21"
+ },
+ {
+  "title": "Embedded minimal surfaces in $\\mathbb{S}^{3}$ and $\\mathbb{B}^{3}$ via equivariant eigenvalue optimization",
+  "keys": [
+   "url:https://doi.org/10.1007/s00222-026-01458-w",
+   "doi:10.1007/s00222-026-01458-w",
+   "oa:W4392119777"
+  ],
+  "date": "2026-12-21"
+ },
+ {
+  "title": "AlphaFold Kinome: Mapping the internal wiring of the cell",
+  "keys": [
+   "url:https://deepmind.google/blog/alphafold-kinome-mapping-the-internal-wiring-of-the-cell",
+   "hn:50838361"
+  ],
+  "date": "2026-12-21"
+ },
+ {
+  "title": "Gemini Titanium",
+  "keys": [
+   "url:https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense",
+   "hn:50921547"
+  ],
+  "date": "2026-12-21"
+ },
+ {
+  "title": "NASA's Roman Space Telescope delivers first images",
+  "keys": [
+   "url:https://nytimes.com/2026/12/07/science/china-asteroid-sample-tianwen.html",
+   "url:https://npr.org/2026/12/07/nx-s1-6062505/nasa-roman-space-telescope-first-seven-images-cosmos",
+   "url:https://npr.org/2026/12/07/nx-s1-6060824/this-structural-marvel-is-likely-sitting-in-your-fridge-right-now",
+   "url:https://sciencenews.org/article/first-images-nasa-roman-space-telescope",
+   "url:https://nytimes.com/2026/12/07/science/nasa-roman-telescope-first-images.html",
+   "story:98d41d74a1"
+  ],
+  "date": "2026-12-21"
  }
 ]
