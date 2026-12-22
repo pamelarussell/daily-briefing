@@ -7389,5 +7389,83 @@
    "story:98d41d74a1"
   ],
   "date": "2026-12-21"
+ },
+ {
+  "title": "Roche acquires Progentos for up to $1.5B to expand multiple sclerosis portfolio",
+  "keys": [
+   "url:https://biopharmadive.com/news/roche-progentos-acquisition-deal-ms-biotech-drug/876781",
+   "url:https://endpoints.news/roche-bets-up-to-1-5b-on-progentos-to-expand-ms-portfolio",
+   "story:97cef81474"
+  ],
+  "date": "2026-12-22"
+ },
+ {
+  "title": "Lilly's monthly obesity pill advances to late-stage trials after success",
+  "keys": [
+   "url:https://statnews.com/2026/12/07/eli-lilly-brenipatide-monthly-obesity-drug-advancing-late-stage-trials",
+   "story:818dee97e1"
+  ],
+  "date": "2026-12-22"
+ },
+ {
+  "title": "Mouse embryos grown entirely outside womb until organ formation begins",
+  "keys": [
+   "url:https://statnews.com/2026/12/10/lab-grown-mouse-embryos-organ-development-scientific-first",
+   "story:cf08e3f45d"
+  ],
+  "date": "2026-12-22"
+ },
+ {
+  "title": "Resistance exercise to attenuate lean mass loss during tirzepatide therapy for obesity: a randomized controlled trial",
+  "keys": [
+   "url:https://doi.org/10.1038/s41591-026-04752-5",
+   "doi:10.1038/s41591-026-04752-5",
+   "pmid:https://pubmed.ncbi.nlm.nih.gov/43003902",
+   "oa:W7225627285"
+  ],
+  "date": "2026-12-22"
+ },
+ {
+  "title": "Tissue reconstruction with generative AI",
+  "keys": [
+   "url:https://doi.org/10.1038/s41592-026-03332-2",
+   "doi:10.1038/s41592-026-03332-2",
+   "pmid:https://pubmed.ncbi.nlm.nih.gov/43120025",
+   "oa:W4407718331"
+  ],
+  "date": "2026-12-22"
+ },
+ {
+  "title": "Scaling limit of the colored ASEP and stochastic six-vertex models",
+  "keys": [
+   "url:https://doi.org/10.5802/pmihes.33",
+   "doi:10.5802/pmihes.33",
+   "oa:W4392487670"
+  ],
+  "date": "2026-12-22"
+ },
+ {
+  "title": "Google releases clinical AI open model for developers",
+  "keys": [
+   "url:https://biopharmadive.com/news/google-deepens-clinical-ai-push-with-new-open-model-for-developers/876399",
+   "story:fc901dd881"
+  ],
+  "date": "2026-12-22"
+ },
+ {
+  "title": "Microsoft says 'humanity has lost control' of AI, calls for action",
+  "keys": [
+   "url:https://theverge.com/policy/1052098/microsoft-president-brad-smith-ai-safety",
+   "story:4904b6c2b0"
+  ],
+  "date": "2026-12-22"
+ },
+ {
+  "title": "Southern Ocean nears shell-dissolving ocean acidification threshold",
+  "keys": [
+   "url:https://science.org/content/article/southern-ocean-nears-ominous-shell-dissolving-threshold",
+   "story:fe9dd5c660"
+  ],
+  "date": "2026-12-22"
  }
 ]
