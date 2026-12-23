@@ -7467,5 +7467,95 @@
    "story:fe9dd5c660"
   ],
   "date": "2026-12-22"
+ },
+ {
+  "title": "Beam Therapeutics' CRISPR therapy for sickle cell disease shows strong Phase 3 results",
+  "keys": [
+   "url:https://genengnews.com/topics/genome-editing/red-wave-new-study-shows-blood-exchange-benefits-adults-with-sickle-cell-disease",
+   "url:https://statnews.com/2026/12/12/beam-therapeutics-crispr-therapy-sickle-cell-disease",
+   "story:be48236864"
+  ],
+  "date": "2026-12-23"
+ },
+ {
+  "title": "Data issues thwart plans for closely watched MASH drug",
+  "keys": [
+   "url:https://statnews.com/2026/12/09/biotech-news-data-issues-thwart-plans-for-closely-watched-mash-drug",
+   "url:https://endpoints.news/cash-strapped-inventiva-plummets-on-delayed-pivotal-mash-readout",
+   "url:https://statnews.com/2026/12/08/inventiva-mash-lanifibranor-clinical-trial-failure",
+   "story:7806338ff5"
+  ],
+  "date": "2026-12-23"
+ },
+ {
+  "title": "Mitochondrial mutation, drift and selection during human development and aging",
+  "keys": [
+   "url:https://doi.org/10.1038/s41588-026-02858-7",
+   "doi:10.1038/s41588-026-02858-7",
+   "pmid:https://pubmed.ncbi.nlm.nih.gov/43126900",
+   "oa:W4382022295"
+  ],
+  "date": "2026-12-23"
+ },
+ {
+  "title": "Frequency of pharmacogenomic variation and medication exposures among participants in the All of Us Research Program",
+  "keys": [
+   "url:https://doi.org/10.1126/scitranslmed.adt8040",
+   "doi:10.1126/scitranslmed.adt8040",
+   "pmid:https://pubmed.ncbi.nlm.nih.gov/43013680",
+   "oa:W4399627910"
+  ],
+  "date": "2026-12-23"
+ },
+ {
+  "title": "A T2T-CHM13 recombination map and globally diverse haplotype reference panel improve phasing and imputation",
+  "keys": [
+   "url:https://doi.org/10.1038/s41588-026-02860-z",
+   "doi:10.1038/s41588-026-02860-z",
+   "pmid:https://pubmed.ncbi.nlm.nih.gov/43132868",
+   "oa:W4408057065"
+  ],
+  "date": "2026-12-23"
+ },
+ {
+  "title": "Strong convergence of uniformly random permutation representations of surface groups",
+  "keys": [
+   "url:https://doi.org/10.1090/jams/1096",
+   "doi:10.1090/jams/1096",
+   "oa:W4415154535"
+  ],
+  "date": "2026-12-23"
+ },
+ {
+  "title": "Anthropic releases Claude Conjectures, AI-made catalog of research ideas",
+  "keys": [
+   "url:https://theverge.com/ai-artificial-intelligence/1059029/anthropic-claude-conjectures-biology-hypotheses",
+   "url:https://nytimes.com/2026/12/17/science/anthropic-conjectures-biology-ai.html",
+   "url:https://endpoints.news/anthropic-launches-claude-conjectures-ai-made-catalog-of-research-ideas",
+   "url:https://wired.com/story/anthropic-wants-to-solve-biology-it-needs-scientists-help",
+   "url:https://nature.com/articles/d41586-026-04156-y",
+   "doi:10.1038/d41586-026-04156-y",
+   "url:https://nature.com/articles/d41586-026-04116-6",
+   "doi:10.1038/d41586-026-04116-6",
+   "story:dabc47483c"
+  ],
+  "date": "2026-12-23"
+ },
+ {
+  "title": "Mistral 5 Nano and Flash",
+  "keys": [
+   "url:https://mistral.ai/news/mistral-5",
+   "hn:50940325"
+  ],
+  "date": "2026-12-23"
+ },
+ {
+  "title": "Dual flat-band surface states in thick rhombohedral graphene",
+  "keys": [
+   "url:https://doi.org/10.1038/s41567-026-03457-3",
+   "doi:10.1038/s41567-026-03457-3",
+   "oa:W7106523197"
+  ],
+  "date": "2026-12-23"
  }
 ]
