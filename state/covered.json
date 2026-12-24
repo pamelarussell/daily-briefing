@@ -7557,5 +7557,90 @@
    "oa:W7106523197"
   ],
   "date": "2026-12-23"
+ },
+ {
+  "title": "Cabaletta halts CAR-T program following patient death in autoimmune trial",
+  "keys": [
+   "url:https://genengnews.com/topics/genome-editing/cabaletta-pauses-clinical-program-after-patient-dies-following-treatment-with-lead-car-t-cell-candidate",
+   "url:https://endpoints.news/cabaletta-halts-its-autoimmune-car-t-program-following-patient-death",
+   "url:https://biopharmadive.com/news/cabaletta-patient-death-autoimmune-car-t-rese-cel/877229",
+   "url:https://statnews.com/2026/12/14/cabaletta-bio-car-t-patient-death-autoimmune-disease-study",
+   "story:ca0b90ad13"
+  ],
+  "date": "2026-12-24"
+ },
+ {
+  "title": "Oruka's psoriasis drug shows potential for once-yearly dosing in Phase 3 success",
+  "keys": [
+   "url:https://biopharmadive.com/news/oruka-psoriasis-drug-long-term-results-everlast-skyrizi/877202",
+   "url:https://endpoints.news/oruka-surges-after-it-touts-yearly-data-for-skyrizi-challenger-pushes-up-phase-3-trial",
+   "url:https://statnews.com/2026/12/14/oruka-therapeutics-psoriasis-drug-trial",
+   "story:1318ed654d"
+  ],
+  "date": "2026-12-24"
+ },
+ {
+  "title": "Three-dimensional interrogation of cell types and instinctive behavior in the periaqueductal gray",
+  "keys": [
+   "url:https://doi.org/10.1016/j.neuron.2026.11.018",
+   "doi:10.1016/j.neuron.2026.11.018",
+   "pmid:https://pubmed.ncbi.nlm.nih.gov/43198518",
+   "oa:W4283707627"
+  ],
+  "date": "2026-12-24"
+ },
+ {
+  "title": "Heimdall: Disentangling tokenizer design in single-cell foundation models",
+  "keys": [
+   "url:https://doi.org/10.1016/j.xgen.2026.101458",
+   "doi:10.1016/j.xgen.2026.101458",
+   "pmid:https://pubmed.ncbi.nlm.nih.gov/43172223",
+   "oa:W4416206635"
+  ],
+  "date": "2026-12-24"
+ },
+ {
+  "title": "Arveson’s hyperrigidity conjecture is false",
+  "keys": [
+   "url:https://doi.org/10.1017/fmp.2026.10041",
+   "doi:10.1017/fmp.2026.10041",
+   "oa:W4394671933"
+  ],
+  "date": "2026-12-24"
+ },
+ {
+  "title": "LingSante-3.1-flash: Pushing the Frontier of Medical Intelligence",
+  "keys": [
+   "url:https://arxiv.org/abs/2612.16318",
+   "arxiv:2612.16318",
+   "hf:2612.16318"
+  ],
+  "date": "2026-12-24"
+ },
+ {
+  "title": "Gemini Helium",
+  "keys": [
+   "url:https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium",
+   "hn:50953587"
+  ],
+  "date": "2026-12-24"
+ },
+ {
+  "title": "Microquasars as the Major Contributors to Galactic Cosmic Rays around the Knee",
+  "keys": [
+   "url:https://doi.org/10.1103/5lvd-k4qb",
+   "doi:10.1103/5lvd-k4qb",
+   "pmid:https://pubmed.ncbi.nlm.nih.gov/43218350",
+   "oa:W4414816014"
+  ],
+  "date": "2026-12-24"
+ },
+ {
+  "title": "Was It Picasso's Work? Is It Yours?",
+  "keys": [
+   "url:https://science.org/content/blog-post/was-it-picasso-s-work-it-yours",
+   "rss:4437efecc3"
+  ],
+  "date": "2026-12-24"
  }
 ]
