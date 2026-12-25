@@ -7642,5 +7642,91 @@
    "rss:4437efecc3"
   ],
   "date": "2026-12-24"
+ },
+ {
+  "title": "AstraZeneca acquires Rhythm Pharmaceuticals for rare obesity drug in $10.1B upfront deal",
+  "keys": [
+   "url:https://statnews.com/2026/12/15/astrazeneca-acquires-rhythm-pharmaceuticals-obesity-imcivree",
+   "url:https://endpoints.news/astrazeneca-to-buy-rhythm-and-its-rare-obesity-drug-for-10-1b-upfront",
+   "url:https://genengnews.com/topics/drug-discovery/astrazeneca-adds-rare-obesity-franchise-with-up-to-11-2b-deal-to-acquire-rhythm-pharmaceuticals",
+   "url:https://biopharmadive.com/news/astrazeneca-rhythm-acquisition-rare-disease-drugs-deal/877343",
+   "story:6e57d2b0ec"
+  ],
+  "date": "2026-12-25"
+ },
+ {
+  "title": "Bristol Myers Squibb and J&J's next-generation blood thinner fails another key trial",
+  "keys": [
+   "url:https://biopharmadive.com/news/bristol-myers-milvexian-fail-secondary-stroke-prevention-study-results/877191",
+   "url:https://statnews.com/2026/12/14/bristol-myers-squibb-blood-thinner-trial",
+   "url:https://endpoints.news/bristol-myers-squibb-and-johnson-johnsons-blood-thinner-misses-in-another-trial",
+   "story:208ff25e79"
+  ],
+  "date": "2026-12-25"
+ },
+ {
+  "title": "Performance of a multi-cancer early detection test in the randomized controlled NHS-Galleri trial",
+  "keys": [
+   "url:https://doi.org/10.1038/s41591-026-04652-8",
+   "doi:10.1038/s41591-026-04652-8",
+   "pmid:https://pubmed.ncbi.nlm.nih.gov/42773209",
+   "oa:W7214040585"
+  ],
+  "date": "2026-12-25"
+ },
+ {
+  "title": "Naked mole rats can breathe through their skin",
+  "keys": [
+   "url:https://nature.com/articles/d41586-026-04132-6",
+   "doi:10.1038/d41586-026-04132-6",
+   "url:https://science.org/content/article/naked-mole-rats-can-breathe-through-their-skin",
+   "story:b0e6000a51"
+  ],
+  "date": "2026-12-25"
+ },
+ {
+  "title": "SLAy-ing oversplitting errors in high-density electrophysiology spike sorting",
+  "keys": [
+   "url:https://doi.org/10.1038/s41592-026-03311-7",
+   "doi:10.1038/s41592-026-03311-7",
+   "pmid:https://pubmed.ncbi.nlm.nih.gov/43120020",
+   "oa:W4411631651"
+  ],
+  "date": "2026-12-25"
+ },
+ {
+  "title": "Reversal in the Stationary Prandtl Equations",
+  "keys": [
+   "url:https://doi.org/10.5802/pmihes.31",
+   "doi:10.5802/pmihes.31",
+   "oa:W4225968188"
+  ],
+  "date": "2026-12-25"
+ },
+ {
+  "title": "New AlphaFold model maps hidden chemical signals in cells",
+  "keys": [
+   "url:https://nature.com/articles/d41586-026-04042-7",
+   "doi:10.1038/d41586-026-04042-7",
+   "story:b4361f16ec"
+  ],
+  "date": "2026-12-25"
+ },
+ {
+  "title": "Expanding our safeguards on AI research",
+  "keys": [
+   "url:https://anthropic.com/news/expanding-safeguards-ai-research",
+   "hn:50960304"
+  ],
+  "date": "2026-12-25"
+ },
+ {
+  "title": "Metalens technology breakthrough could transform medicine and smartphones",
+  "keys": [
+   "url:https://nature.com/articles/d41586-026-03962-8",
+   "doi:10.1038/d41586-026-03962-8",
+   "story:bd844e2d1a"
+  ],
+  "date": "2026-12-25"
  }
 ]
