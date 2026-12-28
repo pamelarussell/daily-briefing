@@ -7892,5 +7892,124 @@
    "oa:W7207867208"
   ],
   "date": "2026-12-27"
+ },
+ {
+  "title": "Novo Nordisk wins FDA approval for CagriSema, a triple GLP-1 combination for weight loss with aggressive pricing",
+  "keys": [
+   "url:https://endpoints.news/novo-wins-approval-for-cagrisema-first-in-new-class-of-weight-loss-drugs",
+   "url:https://nytimes.com/2026/12/17/well/fda-approves-cagrisema-glp-1-glemway.html",
+   "url:https://statnews.com/2026/12/17/fda-approves-cagrisema-weight-loss-treatment-glemway",
+   "url:https://endpoints.news/wegovy-plus-novo-may-lean-into-branding-for-cagrisema-launch",
+   "url:https://statnews.com/2026/12/14/biotech-news-eli-lilly-glp-1-pill-wins-another-fda-approval",
+   "url:https://endpoints.news/why-investors-are-embracing-lillys-biotech-buying-spree",
+   "url:https://statnews.com/pharmalot/2026/12/03/biogen-lupus-studies-mixed-results-trump-drug-rebate-pilot",
+   "story:e29db6b521"
+  ],
+  "date": "2026-12-28"
+ },
+ {
+  "title": "Measles outbreak and deaths surge in US, prompting CDC to announce plan to regain elimination status",
+  "keys": [
+   "url:https://nytimes.com/2026/12/22/health/cdc-measles-elimination-plan.html",
+   "url:https://npr.org/2026/12/23/nx-s1-6089087/cdc-unveils-plan-to-regain-measles-eliminations-status-in-the-u-s",
+   "url:https://npr.org/2026/12/22/nx-s1-6087947/cdc-unveils-plan-to-regain-measles-elimination-status-amid-rising-cases",
+   "url:https://npr.org/2026/12/22/nx-s1-6088934/cdc-releases-a-measles-response-plan-but-its-short-on-specifics",
+   "url:https://statnews.com/2026/12/22/cdc-measles-elimination-plan-public-health-hurdles",
+   "url:https://science.org/content/article/series-failures-caused-measles-epidemic-killed-more-1400-children-bangladesh",
+   "url:https://nytimes.com/2026/12/18/well/measles-cases-wisconsin-outbreaks.html",
+   "url:https://statnews.com/2026/12/17/cdc-mmr-vaccines-measles-elimination-status-senate-health-package",
+   "url:https://statnews.com/2026/12/14/ohio-measles-death-first-in-decades",
+   "url:https://statnews.com/2026/12/11/cdc-measles-death-count-now-matches-states",
+   "url:https://nytimes.com/2026/12/11/health/measles-deaths-cdc.html",
+   "story:1ec838a690"
+  ],
+  "date": "2026-12-28"
+ },
+ {
+  "title": "Intismeran Autogene plus Pembrolizumab for Resected Stage IIB to IV Melanoma",
+  "keys": [
+   "url:https://doi.org/10.1056/nejmoa2609762",
+   "doi:10.1056/nejmoa2609762",
+   "pmid:https://pubmed.ncbi.nlm.nih.gov/43013837",
+   "oa:W7225792625"
+  ],
+  "date": "2026-12-28"
+ },
+ {
+  "title": "ToolUniverse: an open platform for democratizing AI scientists",
+  "keys": [
+   "url:https://doi.org/10.1038/s41592-026-03412-3",
+   "doi:10.1038/s41592-026-03412-3",
+   "pmid:https://pubmed.ncbi.nlm.nih.gov/43149759",
+   "oa:W4415332367"
+  ],
+  "date": "2026-12-28"
+ },
+ {
+  "title": "FEAL: The First Exam for Agentic Laboratories",
+  "keys": [
+   "url:https://arxiv.org/abs/2612.25628",
+   "arxiv:2612.25628",
+   "hf:2612.25628"
+  ],
+  "date": "2026-12-28"
+ },
+ {
+  "title": "Meta and OpenAI expand AI agents capabilities despite concerns about autonomy and security risks",
+  "keys": [
+   "url:https://theverge.com/tech/1060822/meta-muse-agent-network-shared-spaces",
+   "url:https://science.org/content/article/mischievous-mathematician-creates-physical-objects-defy-intuition",
+   "url:https://theverge.com/ai-artificial-intelligence/1058449/openai-gpt-astra-surveillance-machine",
+   "url:https://statnews.com/2026/12/16/health-news-senate-hearing-puts-pressure-on-whole-leaf-kratom",
+   "url:https://theverge.com/tech/1055733/google-gemini-ai-agent",
+   "story:beb531d9ed"
+  ],
+  "date": "2026-12-28"
+ },
+ {
+  "title": "Inelastic signatures of electroweak dark matter",
+  "keys": [
+   "url:https://doi.org/10.1103/yw24-xqlk",
+   "doi:10.1103/yw24-xqlk",
+   "oa:W7208762426"
+  ],
+  "date": "2026-12-28"
+ },
+ {
+  "title": "AI transforms mathematics, with OpenAI claiming solutions to major conjectures and Millennium Prize problems",
+  "keys": [
+   "url:https://quantamagazine.org/the-year-mathematics-changed-forever-20261223",
+   "url:https://nature.com/articles/d41586-026-03980-6",
+   "doi:10.1038/d41586-026-03980-6",
+   "url:https://quantamagazine.org/disproof-of-a-flagship-hypothesis-leaves-computer-scientists-reeling-20261221",
+   "url:https://science.org/content/article/breakthrough-2026",
+   "url:https://twitter.com/__alpoge__/status/2130080183470411888",
+   "hn:50802204",
+   "url:https://twitter.com/littmath/status/2135122318204526837",
+   "hn:50999499",
+   "url:https://github.com/openai/math/blob/main/preprints/Beals-conjecture-and-primes-of-order-three-December-14-2026/paper.pdf",
+   "hn:50902382",
+   "url:https://theverge.com/ai-artificial-intelligence/1059950/openai-solves-another-millennium-prize-mathematics-problem",
+   "url:https://nature.com/articles/d41586-026-04090-z",
+   "doi:10.1038/d41586-026-04090-z",
+   "url:https://nature.com/articles/d41586-026-04079-8",
+   "doi:10.1038/d41586-026-04079-8",
+   "url:https://quantamagazine.org/the-ai-avalanche-continues-to-sweep-over-math-20261211",
+   "url:https://nature.com/articles/d41586-026-03914-2",
+   "doi:10.1038/d41586-026-03914-2",
+   "url:https://nature.com/articles/d41586-026-03730-8",
+   "doi:10.1038/d41586-026-03730-8",
+   "url:https://npr.org/2026/12/23/nx-s1-6088076/ai-toys-common-sense-media-child-development",
+   "story:57b3dc6b92"
+  ],
+  "date": "2026-12-28"
+ },
+ {
+  "title": "AI and the Infinite Beach of Mathematics",
+  "keys": [
+   "url:https://terrytao.wordpress.com/2026/12/20/ai-and-the-infinite-beach-of-mathematics",
+   "rss:ccf5603f53"
+  ],
+  "date": "2026-12-28"
  }
 ]
