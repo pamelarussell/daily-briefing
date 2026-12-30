@@ -8089,5 +8089,92 @@
    "story:3b15f84b66"
   ],
   "date": "2026-12-29"
+ },
+ {
+  "title": "The rank conjecture of Birch and Swinnerton-Dyer for elliptic curves over Q",
+  "keys": [
+   "url:https://alphaxiv.org/abs/2612.birch-and-swinnerton-dyer-rank-conjecture",
+   "hn:50972208"
+  ],
+  "date": "2026-12-30"
+ },
+ {
+  "title": "Nucleic acid sequence design and protein–DNA specificity prediction with NA-MPNN",
+  "keys": [
+   "url:https://doi.org/10.1038/s41592-026-03313-5",
+   "doi:10.1038/s41592-026-03313-5",
+   "pmid:https://pubmed.ncbi.nlm.nih.gov/43149755",
+   "oa:W4414826580"
+  ],
+  "date": "2026-12-30"
+ },
+ {
+  "title": "FDA modernizes clinical trial framework with new paperwork and quality rules",
+  "keys": [
+   "url:https://biopharmadive.com/news/fda-rule-trials-sarepta-praxis-lohypto-veraxa-ipsen/886349",
+   "url:https://endpoints.news/germany-takes-a-step-to-make-its-drug-market-more-appealing-to-pharma-companies",
+   "url:https://statnews.com/2026/12/18/fda-proposes-rule-to-speed-up-clinical-trials",
+   "story:fa52166679"
+  ],
+  "date": "2026-12-30"
+ },
+ {
+  "title": "Sanofi cuts 16 drug candidates and reshuffles R&D in major overhaul",
+  "keys": [
+   "url:https://endpoints.news/six-takeaways-from-belen-garijos-sanofi-pipeline-cuts-and-reorganization",
+   "url:https://endpoints.news/sanofi-cuts-16-assets-in-major-rd-overhaul-that-pushes-out-oncology-neurology",
+   "url:https://wired.com/story/the-ex-bot-saved-me-from-hitting-up-my-ex-and-annoying-my-friends",
+   "story:d0085e8141"
+  ],
+  "date": "2026-12-30"
+ },
+ {
+  "title": "Collateral mutagenesis funnels varied DNA damage types into signature SBS5",
+  "keys": [
+   "url:https://doi.org/10.1038/s41586-026-11407-5",
+   "doi:10.1038/s41586-026-11407-5",
+   "pmid:https://pubmed.ncbi.nlm.nih.gov/43161489",
+   "oa:W4413903588"
+  ],
+  "date": "2026-12-30"
+ },
+ {
+  "title": "A multi-tissue map reveals shared and context-dependent associations with human protein abundance",
+  "keys": [
+   "url:https://doi.org/10.1016/j.cell.2026.12.001",
+   "doi:10.1016/j.cell.2026.12.001",
+   "pmid:https://pubmed.ncbi.nlm.nih.gov/43250684",
+   "oa:W4406314097"
+  ],
+  "date": "2026-12-30"
+ },
+ {
+  "title": "AI audit raises concerns over research integrity in Nobel laureate's lab",
+  "keys": [
+   "url:https://endpoints.news/ai-audit-raises-concerns-over-research-from-nobel-laureate-david-bakers-lab",
+   "url:https://nytimes.com/2026/12/15/science/ai-science-fraud-errors.html",
+   "url:https://statnews.com/2026/12/21/great-ai-audit-science-skeptics-exploit-findings-fuel-skepticism",
+   "story:396e32e2f0"
+  ],
+  "date": "2026-12-30"
+ },
+ {
+  "title": "Anthropic blocks Claude from cybersecurity research that could crack encryption",
+  "keys": [
+   "url:https://theverge.com/ai-artificial-intelligence/1052360/anthropic-claude-cryptography-encryption-research",
+   "url:https://twitter.com/mark_k/status/2134189805395120497",
+   "hn:50965083",
+   "story:e94cbfe696"
+  ],
+  "date": "2026-12-30"
+ },
+ {
+  "title": "Observation of quantum entanglement between free electrons and photons",
+  "keys": [
+   "url:https://doi.org/10.1038/s41567-026-03508-9",
+   "doi:10.1038/s41567-026-03508-9",
+   "oa:W4416538195"
+  ],
+  "date": "2026-12-30"
  }
 ]
