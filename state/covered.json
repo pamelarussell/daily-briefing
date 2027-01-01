@@ -8260,5 +8260,88 @@
    "story:b471200f58"
   ],
   "date": "2026-12-31"
+ },
+ {
+  "title": "Generating eukaryotic reference genome assemblies: Earth BioGenome Project quality standards and recommendations",
+  "keys": [
+   "url:https://doi.org/10.48550/arxiv.2610.03075",
+   "doi:10.48550/arxiv.2610.03075",
+   "arxiv:2610.03075",
+   "pmid:https://pubmed.ncbi.nlm.nih.gov/42859441",
+   "oa:W7220748487"
+  ],
+  "date": "2027-01-01"
+ },
+ {
+  "title": "Complex structure degenerations and collapsing of Calabi-Yau metrics",
+  "keys": [
+   "url:https://doi.org/10.1017/fmp.2026.10042",
+   "doi:10.1017/fmp.2026.10042",
+   "oa:W2948052564"
+  ],
+  "date": "2027-01-01"
+ },
+ {
+  "title": "Gilead's multiple myeloma cell therapy approved by FDA",
+  "keys": [
+   "url:https://biopharmadive.com/news/fda-approves-gilead-multiple-myeloma-zenddmya-anito-cel/886551",
+   "url:https://statnews.com/pharmalot/2026/12/22/gilead-zenddyma-approved-multiple-myeloma-gsk-pauses-trial-enrollment",
+   "url:https://statnews.com/2026/12/22/gilead-cart-anito-cel-multiple-myeloma-zenddmya",
+   "url:https://endpoints.news/gileads-car-t-approval-sets-up-battle-with-carvykti-in-multiple-myeloma",
+   "story:db608d18aa"
+  ],
+  "date": "2027-01-01"
+ },
+ {
+  "title": "Xenon bounces back with surprise win in depression study",
+  "keys": [
+   "url:https://biopharmadive.com/news/xenon-azetukalner-depression-drug-data/886014",
+   "url:https://endpoints.news/xenon-soars-on-late-stage-depression-win-despite-high-dropout-rate",
+   "story:41ee47f6f3"
+  ],
+  "date": "2027-01-01"
+ },
+ {
+  "title": "Hospital closures cut patient mortality by shifting patients to better hospitals",
+  "keys": [
+   "url:https://aeaweb.org/articles?id=10.1257%2Faer.20231366",
+   "doi:10.1257/aer.20231366",
+   "hn:50912733"
+  ],
+  "date": "2027-01-01"
+ },
+ {
+  "title": "Dirac spin liquid candidate in a Rydberg quantum simulator",
+  "keys": [
+   "url:https://doi.org/10.1103/wl5y-j61f",
+   "doi:10.1103/wl5y-j61f",
+   "oa:W7129208737"
+  ],
+  "date": "2027-01-01"
+ },
+ {
+  "title": "Frontier AI arrives in laptop-sized open models approximately 11 months later",
+  "keys": [
+   "url:https://epoch.ai/data-insights/laptop-open-models-eci-gap",
+   "hn:51062875"
+  ],
+  "date": "2027-01-01"
+ },
+ {
+  "title": "med-e1: Towards Building Action Infrastructure for Medical Agents by Recursive Self-Improvement",
+  "keys": [
+   "url:https://arxiv.org/abs/2612.35112",
+   "arxiv:2612.35112",
+   "hf:2612.35112"
+  ],
+  "date": "2027-01-01"
+ },
+ {
+  "title": "The bitter lesson of biology: Compute doesn’t always win",
+  "keys": [
+   "url:https://aaronfeller.substack.com/p/the-bitter-lesson-of-biology",
+   "hn:51061657"
+  ],
+  "date": "2027-01-01"
  }
 ]
